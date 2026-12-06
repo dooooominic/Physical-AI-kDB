@@ -19,6 +19,7 @@ import json
 import re
 from dataclasses import dataclass, field
 from pathlib import Path
+from typing import Literal
 
 import pdfplumber
 from kdb_tools import annotate
@@ -425,15 +426,22 @@ async def judge(model, settings, pairs: list[tuple[dict, dict]]) -> tuple[list[t
 class TextDispute(BaseModel):
     model_row: str = Field(description="the iri of the model row")
     earlier: int = Field(description="index of the EARLIER statement")
-    newer: int = Field(description="index of the NEWER statement that contradicts or supersedes it")
-    reason: str
+    newer: int = Field(description="index of the NEWER statement")
+    reason: str = Field(description="think first: what each statement claims, and whether they can both be true")
+    relation: Literal["contradicts", "agrees", "unrelated"] = Field(description="decided after the reason")
 
 
 class TextDisputes(BaseModel):
     disputes: list[TextDispute] = Field(default_factory=list)
 
 
-TEXT_JUDGE = ("For each model you get statements from earlier papers (EARLIER) and statements from a newer paper "
+TEXT_JUDGE = ("Examples. CONTRADICTS: earlier 'X follows language instructions well' vs newer 'X largely ignores the "
+              "language instruction'; earlier 'X generalizes reliably out of the box' vs newer 'X is brittle under "
+              "camera/robot-state perturbations'; earlier 'X achieves state-of-the-art robust performance on LIBERO' vs "
+              "newer 'X drops to near failure under perturbations'. NOT: earlier 'X shows limited generalization' vs "
+              "newer 'X is brittle' (they agree); earlier 'X is trained on OXE' vs newer 'X ignores language' (different "
+              "properties).\n"
+              "For each model you get statements from earlier papers (EARLIER) and statements from a newer paper "
               "(NEWER), each with an index. Be very strict. List only pairs where both statements are about the SAME "
               "property of the SAME model and the newer statement directly contradicts or "
               "supersedes the earlier one (e.g. earlier: the model generalizes/is robust/achieves X; newer: it fails "
@@ -465,7 +473,7 @@ async def text_disputes(model, settings, paper: Paper, rows: dict[str, dict], ol
     out = []
     for d in run.output.disputes:
         ok = valid.get(d.model_row)
-        if ok and d.earlier in ok[0] and d.newer in ok[1]:
+        if d.relation == "contradicts" and ok and d.earlier in ok[0] and d.newer in ok[1]:
             out.append({"claim": f"{d.model_row}#evidence/{d.earlier}", "disputed_by": [f"{d.model_row}#evidence/{d.newer}"],
                         "evidence": [rows[d.model_row]["evidence"][d.newer]], "_reason": d.reason})
     return out, {"input_tokens": run.usage.input_tokens, "output_tokens": run.usage.output_tokens}

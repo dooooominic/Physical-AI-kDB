@@ -380,8 +380,9 @@ def result_pages(texts) -> list[int]:
 
 
 def make_agent(model, schema: Schema, settings: dict | None = None) -> Agent:
+    settings = {**(settings or {}), "max_tokens": 32000}  # dense result tables need long outputs
     return Agent(model, output_type=schema.out, instructions=INSTRUCTIONS + "\n\n" + terms_block(schema.terms),
-                 retries=3, model_settings=settings or None)
+                 retries=3, model_settings=settings)
 
 
 def chunk_prompt(texts: tuple[str, ...], pages: list[int], known: str, arxiv_id: str, task: str = "") -> str:
