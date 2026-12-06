@@ -428,7 +428,7 @@ class TextDispute(BaseModel):
     earlier: int = Field(description="index of the EARLIER statement")
     newer: int = Field(description="index of the NEWER statement")
     reason: str = Field(description="think first: what each statement claims, and whether they can both be true")
-    relation: Literal["contradicts", "agrees", "unrelated"] = Field(description="decided after the reason")
+    relation: Literal["contradicts", "supersedes", "agrees", "unrelated"] = Field(description="decided after the reason")
 
 
 class TextDisputes(BaseModel):
@@ -469,14 +469,29 @@ async def text_disputes(model, settings, paper: Paper, rows: dict[str, dict], ol
     if not blocks:
         return [], {}
     agent = Agent(model, output_type=TextDisputes, instructions=TEXT_JUDGE, model_settings=settings or None)
-    run = await agent.run("\n\n".join(blocks))
-    out = []
-    for d in run.output.disputes:
-        ok = valid.get(d.model_row)
-        if d.relation == "contradicts" and ok and d.earlier in ok[0] and d.newer in ok[1]:
-            out.append({"claim": f"{d.model_row}#evidence/{d.earlier}", "disputed_by": [f"{d.model_row}#evidence/{d.newer}"],
-                        "evidence": [rows[d.model_row]["evidence"][d.newer]], "_reason": d.reason})
-    return out, {"input_tokens": run.usage.input_tokens, "output_tokens": run.usage.output_tokens}
+    sem = asyncio.Semaphore(6)
+
+    async def one(block):  # one model per call, so long statement lists get full attention
+        async with sem:
+            return await agent.run(
+                "Find at most TWO pairs: the EARLIER statements about this model's capability, performance, generalization "
+                "or language following that the NEWER statements contradict (cannot both be true) or supersede (newer "
+                "evidence shows the earlier capability claim does not hold under the newer, harder evaluation, e.g. "
+                "earlier 'generalizes reliably' / 'state of the art' vs newer 'brittle under perturbations' / 'ignores "
+                "language'). Use relation 'supersedes' for the latter. Statements that only describe architecture, data or "
+                "training are 'unrelated'.\n\n" + block)
+    runs = await asyncio.gather(*(one(b) for b in blocks))
+    out, seen = [], set()
+    for run in runs:
+        for d in run.output.disputes:
+            ok = valid.get(d.model_row)
+            if d.relation in ("contradicts", "supersedes") and ok and d.earlier in ok[0] and d.newer in ok[1] \
+                    and (d.model_row, d.earlier) not in seen:
+                seen.add((d.model_row, d.earlier))
+                out.append({"claim": f"{d.model_row}#evidence/{d.earlier}", "disputed_by": [f"{d.model_row}#evidence/{d.newer}"],
+                            "evidence": [rows[d.model_row]["evidence"][d.newer]], "_reason": f"[{d.relation}] {d.reason}"})
+    usage = {"input_tokens": sum(r.usage.input_tokens for r in runs), "output_tokens": sum(r.usage.output_tokens for r in runs)}
+    return out, usage
 
 
 # ---------------------------------------------------------------- highlights and writing
