@@ -1,0 +1,26 @@
+{
+ "paper": "2303.04137",
+ "lake_snapshot_after": 45,
+ "stats": {
+  "input_tokens": 65243,
+  "output_tokens": 2644,
+  "requests": 4,
+  "contested_detail": [],
+  "models": 4,
+  "datasets": 0,
+  "trained_on": 0,
+  "results": 0,
+  "contested": 0,
+  "dropped": 0
+ },
+ "rows_written": [
+  "papers/https://data.aegean.ai/vla/kz2206/papers/2303.04137",
+  "models/https://data.aegean.ai/vla/kz2206/models/diffusion-policy",
+  "models/https://data.aegean.ai/vla/kz2206/models/bet",
+  "models/https://data.aegean.ai/vla/kz2206/models/ibc",
+  "models/https://data.aegean.ai/vla/kz2206/models/lstm-gmm"
+ ],
+ "contested": [],
+ "dropped": [],
+ "check_errors": []
+}

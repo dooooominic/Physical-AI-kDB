@@ -1,0 +1,29 @@
+{
+ "paper": "2403.12945",
+ "lake_snapshot_after": 77,
+ "stats": {
+  "input_tokens": 117473,
+  "output_tokens": 3756,
+  "requests": 8,
+  "contested_detail": [],
+  "models": 1,
+  "datasets": 2,
+  "trained_on": 2,
+  "results": 0,
+  "contested": 0,
+  "dropped": 1
+ },
+ "rows_written": [
+  "papers/https://data.aegean.ai/vla/kz2206/papers/2403.12945",
+  "models/https://data.aegean.ai/vla/kz2206/models/diffusion-policy",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/droid",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/open-x-embodiment-dataset",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/diffusion-policy--droid--co-training",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/diffusion-policy--open-x-embodiment-dataset--co-training"
+ ],
+ "contested": [],
+ "dropped": [
+  "datasets: the quote is not word for word on page 3 (or anywhere in the paper): 'BridgeData V2 [59] 60.1k 82 24'"
+ ],
+ "check_errors": []
+}

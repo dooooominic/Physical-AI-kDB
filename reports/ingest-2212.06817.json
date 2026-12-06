@@ -1,0 +1,37 @@
+{
+ "paper": "2212.06817",
+ "lake_snapshot_after": 32,
+ "stats": {
+  "input_tokens": 101506,
+  "output_tokens": 6197,
+  "requests": 8,
+  "contested_detail": [],
+  "models": 5,
+  "datasets": 4,
+  "trained_on": 6,
+  "results": 0,
+  "contested": 0,
+  "dropped": 0
+ },
+ "rows_written": [
+  "papers/https://data.aegean.ai/vla/kz2206/papers/2212.06817",
+  "models/https://data.aegean.ai/vla/kz2206/models/rt-1",
+  "models/https://data.aegean.ai/vla/kz2206/models/gato",
+  "models/https://data.aegean.ai/vla/kz2206/models/bc-z",
+  "models/https://data.aegean.ai/vla/kz2206/models/bc-z-xl",
+  "models/https://data.aegean.ai/vla/kz2206/models/saycan",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/rt-1-robot-demonstration-dataset",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/kuka-bin-picking-data-qt-opt",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/rt-1-teleoperation-demonstration-data-everyday-robots",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/qt-opt-kuka-bin-picking-data",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/gato--rt-1-robot-demonstration-dataset--fine-tuning",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/bc-z--rt-1-robot-demonstration-dataset--fine-tuning",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/bc-z-xl--rt-1-robot-demonstration-dataset--fine-tuning",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/rt-1--kuka-bin-picking-data-qt-opt--co-training",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/rt-1--rt-1-teleoperation-demonstration-data-everyday-robots--pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/rt-1--qt-opt-kuka-bin-picking-data--co-training"
+ ],
+ "contested": [],
+ "dropped": [],
+ "check_errors": []
+}

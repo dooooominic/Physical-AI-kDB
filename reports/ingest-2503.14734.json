@@ -1,0 +1,38 @@
+{
+ "paper": "2503.14734",
+ "lake_snapshot_after": 161,
+ "stats": {
+  "input_tokens": 172129,
+  "output_tokens": 6019,
+  "requests": 11,
+  "contested_detail": [],
+  "models": 3,
+  "datasets": 7,
+  "trained_on": 4,
+  "results": 0,
+  "contested": 0,
+  "dropped": 1
+ },
+ "rows_written": [
+  "papers/https://data.aegean.ai/vla/kz2206/papers/2503.14734",
+  "models/https://data.aegean.ai/vla/kz2206/models/gr00t-n1",
+  "models/https://data.aegean.ai/vla/kz2206/models/eagle-2",
+  "models/https://data.aegean.ai/vla/kz2206/models/diffusion-policy",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/open-x-embodiment-dataset",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/gr00t-n1-humanoid-pre-training-dataset",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/agibot-alpha",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/dexmimicgen-simulation-trajectories-gr00t-n1",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/gr00t-n1-neural-trajectories",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/ego4d",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/epic-kitchens",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/gr00t-n1--open-x-embodiment-dataset--pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/gr00t-n1--gr00t-n1-humanoid-pre-training-dataset--pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/gr00t-n1--agibot-alpha--pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/gr00t-n1--gr00t-n1-neural-trajectories--co-training"
+ ],
+ "contested": [],
+ "dropped": [
+  "trained_on: the quote is not word for word on page 7 (or anywhere in the paper): 'Considering the pre-training and post-training datasets, we have generated 780,000 simulation trajectories'"
+ ],
+ "check_errors": []
+}

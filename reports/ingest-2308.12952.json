@@ -1,0 +1,32 @@
+{
+ "paper": "2308.12952",
+ "lake_snapshot_after": 41,
+ "stats": {
+  "input_tokens": 43701,
+  "output_tokens": 3377,
+  "requests": 3,
+  "contested_detail": [],
+  "models": 8,
+  "datasets": 2,
+  "trained_on": 0,
+  "results": 0,
+  "contested": 0,
+  "dropped": 0
+ },
+ "rows_written": [
+  "papers/https://data.aegean.ai/vla/kz2206/papers/2308.12952",
+  "models/https://data.aegean.ai/vla/kz2206/models/rt-1",
+  "models/https://data.aegean.ai/vla/kz2206/models/bc-z",
+  "models/https://data.aegean.ai/vla/kz2206/models/act",
+  "models/https://data.aegean.ai/vla/kz2206/models/gcbc",
+  "models/https://data.aegean.ai/vla/kz2206/models/d-gcbc",
+  "models/https://data.aegean.ai/vla/kz2206/models/crl",
+  "models/https://data.aegean.ai/vla/kz2206/models/lcbc",
+  "models/https://data.aegean.ai/vla/kz2206/models/bet",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/bridgedata-v2",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/bridgedata"
+ ],
+ "contested": [],
+ "dropped": [],
+ "check_errors": []
+}

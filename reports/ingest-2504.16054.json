@@ -1,0 +1,34 @@
+{
+ "paper": "2504.16054",
+ "lake_snapshot_after": 220,
+ "stats": {
+  "input_tokens": 159363,
+  "output_tokens": 5663,
+  "requests": 8,
+  "contested_detail": [],
+  "models": 4,
+  "datasets": 2,
+  "trained_on": 2,
+  "results": 0,
+  "contested": 0,
+  "dropped": 3
+ },
+ "rows_written": [
+  "papers/https://data.aegean.ai/vla/kz2206/papers/2504.16054",
+  "models/https://data.aegean.ai/vla/kz2206/models/pi0-5",
+  "models/https://data.aegean.ai/vla/kz2206/models/pi0-fast-flow",
+  "models/https://data.aegean.ai/vla/kz2206/models/pi0",
+  "models/https://data.aegean.ai/vla/kz2206/models/gpt-4",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/pi-dataset-dexterous-manipulation-data",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/open-x-embodiment-dataset",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/pi0-5--pi-dataset-dexterous-manipulation-data--fine-tuning",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/pi0-5--open-x-embodiment-dataset--pretraining"
+ ],
+ "contested": [],
+ "dropped": [
+  "models: the quote is not word for word on page 2 (or anywhere in the paper): 'Building on the \u03c0 VLA, we propose to include a range of'",
+  "models: the quote is not word for word on page 10 (or anywhere in the paper): 'We compare \u03c0 to the original \u03c0 VLA as well as an improved version of \u03c0'",
+  "models: the quote is not word for word on page 11 (or anywhere in the paper): '\u03c0 is trained on about 400'"
+ ],
+ "check_errors": []
+}

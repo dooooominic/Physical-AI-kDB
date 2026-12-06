@@ -1,0 +1,45 @@
+{
+ "paper": "2112.03227",
+ "lake_snapshot_after": 26,
+ "stats": {
+  "input_tokens": 54659,
+  "output_tokens": 5626,
+  "requests": 4,
+  "contested_detail": [],
+  "models": 1,
+  "datasets": 2,
+  "trained_on": 1,
+  "results": 14,
+  "contested": 0,
+  "dropped": 4
+ },
+ "rows_written": [
+  "papers/https://data.aegean.ai/vla/kz2206/papers/2112.03227",
+  "models/https://data.aegean.ai/vla/kz2206/models/mcil",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/calvin-dataset",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/calvin",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/mcil--calvin--fine-tuning",
+  "results/https://data.aegean.ai/vla/kz2206/results/2112.03227-p7-18fa0f3709",
+  "results/https://data.aegean.ai/vla/kz2206/results/2112.03227-p7-16d1cf3c97",
+  "results/https://data.aegean.ai/vla/kz2206/results/2112.03227-p7-c9b8706e97",
+  "results/https://data.aegean.ai/vla/kz2206/results/2112.03227-p7-70d2110f55",
+  "results/https://data.aegean.ai/vla/kz2206/results/2112.03227-p7-af3bf5e214",
+  "results/https://data.aegean.ai/vla/kz2206/results/2112.03227-p7-e69ed8aef9",
+  "results/https://data.aegean.ai/vla/kz2206/results/2112.03227-p7-810daad52b",
+  "results/https://data.aegean.ai/vla/kz2206/results/2112.03227-p7-3ba47da27e",
+  "results/https://data.aegean.ai/vla/kz2206/results/2112.03227-p7-accd48fe99",
+  "results/https://data.aegean.ai/vla/kz2206/results/2112.03227-p7-3726280eca",
+  "results/https://data.aegean.ai/vla/kz2206/results/2112.03227-p7-22fb6feadb",
+  "results/https://data.aegean.ai/vla/kz2206/results/2112.03227-p7-cb44e288ed",
+  "results/https://data.aegean.ai/vla/kz2206/results/2112.03227-p7-8bea82da5c",
+  "results/https://data.aegean.ai/vla/kz2206/results/2112.03227-p7-411ec66c5f"
+ ],
+ "contested": [],
+ "dropped": [
+  "results: '0.3' appears 2 times on page 7; give row_label and column_label exactly as printed",
+  "results: '0' appears 7 times on page 7; give row_label and column_label exactly as printed",
+  "results: '0' appears 10 times on page 7; give row_label and column_label exactly as printed",
+  "results: '0' appears 10 times on page 7; give row_label and column_label exactly as printed"
+ ],
+ "check_errors": []
+}

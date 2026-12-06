@@ -1,0 +1,12 @@
+# OpenRouter, paid model with a credit limit on the key. The key is read from OPENROUTER_API_KEY.
+base_url = "https://openrouter.ai/api/v1"
+model = "anthropic/claude-haiku-5.5"
+context = 200000                         # we budget prompts well below the model's 1M context
+api_key_env = "OPENROUTER_API_KEY"
+
+[lake]
+# Written by `kdb lake init`. Paths are relative to this file. See kdb.toml.example for RustFS.
+catalog = "lake/catalog.ducklake"
+data_path = "lake/data/"
+team = "kz2206"
+iri_base = "https://data.aegean.ai/vla/kz2206/"

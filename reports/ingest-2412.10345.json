@@ -1,0 +1,1150 @@
+{
+ "paper": "2412.10345",
+ "lake_snapshot_after": 126,
+ "stats": {
+  "input_tokens": 142870,
+  "output_tokens": 23013,
+  "requests": 9,
+  "contested_detail": [
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/13a323eb38",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-25e1c4619d#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-39a98a0f6d#evidence/0"
+    ],
+    "reason": "Same model (OpenVLA), same benchmark (SIMPLER Visual Matching, Google Robot), same success-rate metric; 34.3 vs 47.1 is a genuine numeric disagreement for the same claim."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/38728bc71c",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-4d57f2797e#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-39a98a0f6d#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 0.0 vs 47.1 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/375c91a060",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-956d658d3e#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-39a98a0f6d#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 63.0 vs 47.1 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/7020ab2c0d",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-d37cfe91f1#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-39a98a0f6d#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 56.3 vs 47.1 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/8db8974da9",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-f7318fcad2#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-39a98a0f6d#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 18.0 vs 47.1 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/bce53c0788",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-25e1c4619d#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-f67e6546ea#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 34.3 vs 15.3 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/6c0419553b",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-4d57f2797e#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-f67e6546ea#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 0.0 vs 15.3 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/d33bff487b",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-956d658d3e#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-f67e6546ea#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 63.0 vs 15.3 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/8fe1bc5ddd",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-d37cfe91f1#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-f67e6546ea#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 56.3 vs 15.3 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/9991a641e1",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-f7318fcad2#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-f67e6546ea#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 18.0 vs 15.3 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/75605cbd8a",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-25e1c4619d#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-3befc7f7b9#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 34.3 vs 49.5 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/b5ea3a8f72",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-4d57f2797e#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-3befc7f7b9#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 0.0 vs 49.5 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/c2ae18f3a3",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-956d658d3e#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-3befc7f7b9#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 63.0 vs 49.5 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/45f93a7655",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-d37cfe91f1#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-3befc7f7b9#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 56.3 vs 49.5 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/0c754ecca0",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-f7318fcad2#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-3befc7f7b9#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 18.0 vs 49.5 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/552db7fe26",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-051b6692a7#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-fd4b7dc0be#evidence/0"
+    ],
+    "reason": "Same model, Variant Aggregation benchmark, and metric; 39.3 vs 54.0 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/1c4b931eaf",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-094bcb7237#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-fd4b7dc0be#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 28.8 vs 54.0 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/f3850b2877",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-6e0c5fa95a#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-fd4b7dc0be#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 60.8 vs 54.0 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/9f72189299",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-a0bc53d844#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-fd4b7dc0be#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 67.7 vs 54.0 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/d066dc4db2",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-051b6692a7#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-8dbb335e6a#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 39.3 vs 52.8 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/54ae421c33",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-094bcb7237#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-8dbb335e6a#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 28.8 vs 52.8 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/d904a59965",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-6e0c5fa95a#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-8dbb335e6a#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 60.8 vs 52.8 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/bdd01bd32a",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-a0bc53d844#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-8dbb335e6a#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 67.7 vs 52.8 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/a257255b0a",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-094bcb7237#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-c217726359#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 28.8 vs 40.2 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/572ef2c40e",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-6e0c5fa95a#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-c217726359#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 60.8 vs 40.2 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/899aecae50",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-a0bc53d844#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-c217726359#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 67.7 vs 40.2 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/80cf479d80",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-5550a55b45#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-3fd018fd7d#evidence/0"
+    ],
+    "reason": "Same model (Octo), Visual Matching benchmark, and metric; 11.0 vs 3.0 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/94f13049d5",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-752e4dbea5#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-3fd018fd7d#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 4.2 vs 3.0 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/83f698d940",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-9b95db7999#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-3fd018fd7d#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 17.0 vs 3.0 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/b2b791ecdb",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-a483fa44e2#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-3fd018fd7d#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 22.7 vs 3.0 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/9f65a6409e",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-c3429e09b7#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-3fd018fd7d#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 0.0 vs 3.0 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/5eaec039d0",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-5550a55b45#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-483b460158#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 11.0 vs 1.3 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/dd3c922ade",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-752e4dbea5#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-483b460158#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 4.2 vs 1.3 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/e4162eee6e",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-9b95db7999#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-483b460158#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 17.0 vs 1.3 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/d28d2264e1",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-a483fa44e2#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-483b460158#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 22.7 vs 1.3 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/c6f1dc332f",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-c3429e09b7#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-483b460158#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 0.0 vs 1.3 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/0b9bc6e939",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-5550a55b45#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-92d7ae69b0#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 11.0 vs 1.0 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/d2d4e5374c",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-752e4dbea5#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-92d7ae69b0#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 4.2 vs 1.0 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/e24069f5a5",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-9b95db7999#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-92d7ae69b0#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 17.0 vs 1.0 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/7906807817",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-a483fa44e2#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-92d7ae69b0#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 22.7 vs 1.0 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/49e7870016",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-c3429e09b7#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-92d7ae69b0#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 0.0 vs 1.0 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/4428d11783",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-03c2bab1f3#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-db1be04519#evidence/0"
+    ],
+    "reason": "Octo on Variant Aggregation; 1.1 vs 4.2 genuinely disagree under same metric."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/ed03b111b6",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-208c1cbbcd#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-db1be04519#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 0.6 vs 4.2 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/c9fd4f705a",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-9d53616f85#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-db1be04519#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 1.2 vs 4.2 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/bf6aa2311c",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-d51ce848ef#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-db1be04519#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 3.1 vs 4.2 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/b13c4c79ef",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-03c2bab1f3#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-eb08d54b63#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 1.1 vs 17.0 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/3150242346",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-208c1cbbcd#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-eb08d54b63#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 0.6 vs 17.0 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/a6b8c93f3f",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-9d53616f85#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-eb08d54b63#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 1.2 vs 17.0 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/7465e85346",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-d51ce848ef#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-eb08d54b63#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 3.1 vs 17.0 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/ba8210124d",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-03c2bab1f3#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-746b4e66f2#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 1.1 vs 22.0 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/985e212798",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-208c1cbbcd#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-746b4e66f2#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 0.6 vs 22.0 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/700bf2cb25",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-9d53616f85#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-746b4e66f2#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 1.2 vs 22.0 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/da0ca24938",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-d51ce848ef#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-746b4e66f2#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 3.1 vs 22.0 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/554c18ca83",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-03c2bab1f3#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-09d03e29fb#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 1.1 vs 8.2 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/8353a7ab7c",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-208c1cbbcd#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-09d03e29fb#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 0.6 vs 8.2 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/d6b26f4eae",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-9d53616f85#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-09d03e29fb#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 1.2 vs 8.2 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/0951847671",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-d51ce848ef#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-09d03e29fb#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 3.1 vs 8.2 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/ac8bd73e59",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-18744fe040#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-13a0e1593f#evidence/0"
+    ],
+    "reason": "Same model (RT-X), Visual Matching benchmark, and metric; 21.3 vs 55.0 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/bce36a7858",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-255cab152c#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-13a0e1593f#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 56.7 vs 55.0 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/3f43277993",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-605431a79a#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-13a0e1593f#evidence/0"
+    ],
+    "reason": "Same model, benchmark, and metric; 59.7 vs 55.0 genuinely disagree."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/1c932b529f",
+    "claim": "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/4",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/22"
+    ],
+    "reason": "Earlier paper presents OpenVLA as a strong, broadly generalizing open-source VLA trained on 970k demonstrations; newer paper states OpenVLA shows limited generalization and overfits to the finetuning distribution, directly contradicting the generalization claim."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/0597ce7ef2",
+    "claim": "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/18",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/22"
+    ],
+    "reason": "Earlier statement says OpenVLA performs slightly better than the approach because of large-scale data; newer paper says OpenVLA has limited generalization. Not a direct contradiction of the same property, so this is weaker; kept only as context."
+   }
+  ],
+  "models": 7,
+  "datasets": 5,
+  "trained_on": 8,
+  "results": 49,
+  "contested": 62,
+  "dropped": 2
+ },
+ "rows_written": [
+  "papers/https://data.aegean.ai/vla/kz2206/papers/2412.10345",
+  "models/https://data.aegean.ai/vla/kz2206/models/tracevla",
+  "models/https://data.aegean.ai/vla/kz2206/models/tracevla-phi3",
+  "models/https://data.aegean.ai/vla/kz2206/models/openvla",
+  "models/https://data.aegean.ai/vla/kz2206/models/octo",
+  "models/https://data.aegean.ai/vla/kz2206/models/rt-x",
+  "models/https://data.aegean.ai/vla/kz2206/models/openvla-phi3",
+  "models/https://data.aegean.ai/vla/kz2206/models/cotracker",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/bridgedata-v2",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/rt-1-robot-demonstration-dataset",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/open-x-embodiment-dataset",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/tracevla-visual-trace-prompting-dataset",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/libero",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/tracevla--tracevla-visual-trace-prompting-dataset--fine-tuning",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/openvla--open-x-embodiment-dataset--pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/tracevla-phi3--open-x-embodiment-dataset--pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/openvla--open-x-embodiment-dataset--fine-tuning",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/tracevla--bridgedata-v2--fine-tuning",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/tracevla--rt-1-robot-demonstration-dataset--fine-tuning",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/openvla--libero--fine-tuning",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/tracevla--libero--fine-tuning",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-1ab60a774f",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-ad4552b43a",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-7dd88abc1a",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-e5d6cba261",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-97835d5ba7",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-b4c2a79721",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-4669b6f6a0",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-39a98a0f6d",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-f67e6546ea",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-3befc7f7b9",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-fd4b7dc0be",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-8dbb335e6a",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-c217726359",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-3fd018fd7d",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-483b460158",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-92d7ae69b0",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-db1be04519",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-eb08d54b63",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-746b4e66f2",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-09d03e29fb",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-13a0e1593f",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-5fe4e0e392",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-b364feab32",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-d4d978e420",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-9100172259",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-2851687e85",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-da081ed5b8",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-f15375fb41",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-ea412f4ae3",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-ca3a60ff4a",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-28c22d7f39",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-4cf28db137",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-f01295361f",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-934dad0400",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-4f1e5dc758",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-d1ccb87213",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-3a2af3d51e",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-aa05ffbd69",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-dc810dd614",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-d2cefd9f7e",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-ea36ac5942",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-b8f28f2aaf",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-9fb92212cc",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-74abd72c4f",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-50061f6f60",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-6e38b82910",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-3376feda20",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-cccff65bef",
+  "results/https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-d68655b693",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/13a323eb38",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/38728bc71c",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/375c91a060",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/7020ab2c0d",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/8db8974da9",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/bce53c0788",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/6c0419553b",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/d33bff487b",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/8fe1bc5ddd",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/9991a641e1",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/75605cbd8a",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/b5ea3a8f72",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/c2ae18f3a3",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/45f93a7655",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/0c754ecca0",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/552db7fe26",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/1c4b931eaf",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/f3850b2877",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/9f72189299",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/d066dc4db2",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/54ae421c33",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/d904a59965",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/bdd01bd32a",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/a257255b0a",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/572ef2c40e",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/899aecae50",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/80cf479d80",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/94f13049d5",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/83f698d940",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/b2b791ecdb",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/9f65a6409e",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/5eaec039d0",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/dd3c922ade",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/e4162eee6e",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/d28d2264e1",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/c6f1dc332f",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/0b9bc6e939",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/d2d4e5374c",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/e24069f5a5",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/7906807817",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/49e7870016",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/4428d11783",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/ed03b111b6",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/c9fd4f705a",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/bf6aa2311c",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/b13c4c79ef",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/3150242346",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/a6b8c93f3f",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/7465e85346",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/ba8210124d",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/985e212798",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/700bf2cb25",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/da0ca24938",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/554c18ca83",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/8353a7ab7c",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/d6b26f4eae",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/0951847671",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/ac8bd73e59",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/bce36a7858",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/3f43277993",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/1c932b529f",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/0597ce7ef2"
+ ],
+ "contested": [
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/13a323eb38",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-25e1c4619d#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-39a98a0f6d#evidence/0"
+   ],
+   "reason": "Same model (OpenVLA), same benchmark (SIMPLER Visual Matching, Google Robot), same success-rate metric; 34.3 vs 47.1 is a genuine numeric disagreement for the same claim."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/38728bc71c",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-4d57f2797e#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-39a98a0f6d#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 0.0 vs 47.1 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/375c91a060",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-956d658d3e#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-39a98a0f6d#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 63.0 vs 47.1 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/7020ab2c0d",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-d37cfe91f1#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-39a98a0f6d#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 56.3 vs 47.1 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/8db8974da9",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-f7318fcad2#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-39a98a0f6d#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 18.0 vs 47.1 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/bce53c0788",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-25e1c4619d#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-f67e6546ea#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 34.3 vs 15.3 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/6c0419553b",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-4d57f2797e#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-f67e6546ea#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 0.0 vs 15.3 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/d33bff487b",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-956d658d3e#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-f67e6546ea#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 63.0 vs 15.3 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/8fe1bc5ddd",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-d37cfe91f1#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-f67e6546ea#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 56.3 vs 15.3 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/9991a641e1",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-f7318fcad2#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-f67e6546ea#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 18.0 vs 15.3 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/75605cbd8a",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-25e1c4619d#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-3befc7f7b9#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 34.3 vs 49.5 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/b5ea3a8f72",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-4d57f2797e#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-3befc7f7b9#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 0.0 vs 49.5 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/c2ae18f3a3",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-956d658d3e#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-3befc7f7b9#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 63.0 vs 49.5 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/45f93a7655",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-d37cfe91f1#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-3befc7f7b9#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 56.3 vs 49.5 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/0c754ecca0",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-f7318fcad2#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-3befc7f7b9#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 18.0 vs 49.5 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/552db7fe26",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-051b6692a7#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-fd4b7dc0be#evidence/0"
+   ],
+   "reason": "Same model, Variant Aggregation benchmark, and metric; 39.3 vs 54.0 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/1c4b931eaf",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-094bcb7237#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-fd4b7dc0be#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 28.8 vs 54.0 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/f3850b2877",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-6e0c5fa95a#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-fd4b7dc0be#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 60.8 vs 54.0 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/9f72189299",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-a0bc53d844#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-fd4b7dc0be#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 67.7 vs 54.0 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/d066dc4db2",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-051b6692a7#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-8dbb335e6a#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 39.3 vs 52.8 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/54ae421c33",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-094bcb7237#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-8dbb335e6a#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 28.8 vs 52.8 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/d904a59965",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-6e0c5fa95a#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-8dbb335e6a#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 60.8 vs 52.8 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/bdd01bd32a",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-a0bc53d844#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-8dbb335e6a#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 67.7 vs 52.8 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/a257255b0a",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-094bcb7237#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-c217726359#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 28.8 vs 40.2 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/572ef2c40e",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-6e0c5fa95a#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-c217726359#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 60.8 vs 40.2 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/899aecae50",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-a0bc53d844#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-c217726359#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 67.7 vs 40.2 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/80cf479d80",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-5550a55b45#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-3fd018fd7d#evidence/0"
+   ],
+   "reason": "Same model (Octo), Visual Matching benchmark, and metric; 11.0 vs 3.0 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/94f13049d5",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-752e4dbea5#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-3fd018fd7d#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 4.2 vs 3.0 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/83f698d940",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-9b95db7999#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-3fd018fd7d#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 17.0 vs 3.0 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/b2b791ecdb",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-a483fa44e2#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-3fd018fd7d#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 22.7 vs 3.0 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/9f65a6409e",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-c3429e09b7#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-3fd018fd7d#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 0.0 vs 3.0 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/5eaec039d0",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-5550a55b45#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-483b460158#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 11.0 vs 1.3 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/dd3c922ade",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-752e4dbea5#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-483b460158#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 4.2 vs 1.3 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/e4162eee6e",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-9b95db7999#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-483b460158#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 17.0 vs 1.3 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/d28d2264e1",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-a483fa44e2#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-483b460158#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 22.7 vs 1.3 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/c6f1dc332f",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-c3429e09b7#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-483b460158#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 0.0 vs 1.3 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/0b9bc6e939",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-5550a55b45#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-92d7ae69b0#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 11.0 vs 1.0 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/d2d4e5374c",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-752e4dbea5#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-92d7ae69b0#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 4.2 vs 1.0 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/e24069f5a5",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-9b95db7999#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-92d7ae69b0#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 17.0 vs 1.0 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/7906807817",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-a483fa44e2#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-92d7ae69b0#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 22.7 vs 1.0 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/49e7870016",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-c3429e09b7#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-92d7ae69b0#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 0.0 vs 1.0 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/4428d11783",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-03c2bab1f3#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-db1be04519#evidence/0"
+   ],
+   "reason": "Octo on Variant Aggregation; 1.1 vs 4.2 genuinely disagree under same metric."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/ed03b111b6",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-208c1cbbcd#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-db1be04519#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 0.6 vs 4.2 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/c9fd4f705a",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-9d53616f85#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-db1be04519#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 1.2 vs 4.2 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/bf6aa2311c",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-d51ce848ef#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-db1be04519#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 3.1 vs 4.2 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/b13c4c79ef",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-03c2bab1f3#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-eb08d54b63#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 1.1 vs 17.0 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/3150242346",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-208c1cbbcd#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-eb08d54b63#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 0.6 vs 17.0 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/a6b8c93f3f",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-9d53616f85#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-eb08d54b63#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 1.2 vs 17.0 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/7465e85346",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-d51ce848ef#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-eb08d54b63#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 3.1 vs 17.0 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/ba8210124d",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-03c2bab1f3#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-746b4e66f2#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 1.1 vs 22.0 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/985e212798",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-208c1cbbcd#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-746b4e66f2#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 0.6 vs 22.0 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/700bf2cb25",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-9d53616f85#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-746b4e66f2#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 1.2 vs 22.0 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/da0ca24938",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-d51ce848ef#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-746b4e66f2#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 3.1 vs 22.0 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/554c18ca83",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-03c2bab1f3#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-09d03e29fb#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 1.1 vs 8.2 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/8353a7ab7c",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-208c1cbbcd#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-09d03e29fb#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 0.6 vs 8.2 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/d6b26f4eae",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-9d53616f85#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-09d03e29fb#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 1.2 vs 8.2 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/0951847671",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-d51ce848ef#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-09d03e29fb#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 3.1 vs 8.2 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/ac8bd73e59",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-18744fe040#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-13a0e1593f#evidence/0"
+   ],
+   "reason": "Same model (RT-X), Visual Matching benchmark, and metric; 21.3 vs 55.0 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/bce36a7858",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-255cab152c#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-13a0e1593f#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 56.7 vs 55.0 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/3f43277993",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-605431a79a#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-13a0e1593f#evidence/0"
+   ],
+   "reason": "Same model, benchmark, and metric; 59.7 vs 55.0 genuinely disagree."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/1c932b529f",
+   "claim": "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/4",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/22"
+   ],
+   "reason": "Earlier paper presents OpenVLA as a strong, broadly generalizing open-source VLA trained on 970k demonstrations; newer paper states OpenVLA shows limited generalization and overfits to the finetuning distribution, directly contradicting the generalization claim."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/0597ce7ef2",
+   "claim": "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/18",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/22"
+   ],
+   "reason": "Earlier statement says OpenVLA performs slightly better than the approach because of large-scale data; newer paper says OpenVLA has limited generalization. Not a direct contradiction of the same property, so this is weaker; kept only as context."
+  }
+ ],
+ "dropped": [
+  "results: no '50.4' on the same line as the row '50.4% 52.2% 31.0% 55.0% 52.4% 23.2% 44.0%' on page 6",
+  "results: no '53.7' on the same line as the row '53.7% 28.0% 57.0% 56.4% 60.0% 31.0% 47.7%' on page 6"
+ ],
+ "check_errors": []
+}

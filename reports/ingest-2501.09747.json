@@ -1,0 +1,39 @@
+{
+ "paper": "2501.09747",
+ "lake_snapshot_after": 155,
+ "stats": {
+  "input_tokens": 136676,
+  "output_tokens": 5925,
+  "requests": 8,
+  "contested_detail": [],
+  "models": 4,
+  "datasets": 4,
+  "trained_on": 4,
+  "results": 0,
+  "contested": 0,
+  "dropped": 4
+ },
+ "rows_written": [
+  "papers/https://data.aegean.ai/vla/kz2206/papers/2501.09747",
+  "models/https://data.aegean.ai/vla/kz2206/models/fast",
+  "models/https://data.aegean.ai/vla/kz2206/models/openvla",
+  "models/https://data.aegean.ai/vla/kz2206/models/pi0-fast",
+  "models/https://data.aegean.ai/vla/kz2206/models/pi0",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/droid",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/open-x-embodiment-dataset",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/bridgedata-v2",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/libero",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/fast--droid--fine-tuning",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/pi0-fast--droid--co-training",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/openvla--libero--fine-tuning",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/pi0--droid--fine-tuning"
+ ],
+ "contested": [],
+ "dropped": [
+  "models: the quote is not word for word on page 9 (or anywhere in the paper): 'we train the \u03c0 model from the previous section on the cross-embodied robot data mixture used by \u03c0 [7]'",
+  "trained_on: the quote is not word for word on page 10 (or anywhere in the paper): 'cross-embodied robot data mixture used by \u03c0 [7]'",
+  "findings: the quote is not word for word on page 9 (or anywhere in the paper): 'the diffusion \u03c0 model often ignores the language'",
+  "models: the quote is not word for word on page 16 (or anywhere in the paper): 'We train policies with \u03c0 [7] and OpenVLA [39] backbones.'"
+ ],
+ "check_errors": []
+}

@@ -1,0 +1,609 @@
+{
+ "paper": "2509.09674",
+ "lake_snapshot_after": 190,
+ "stats": {
+  "input_tokens": 157301,
+  "output_tokens": 16628,
+  "requests": 11,
+  "contested_detail": [
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/58d3fa9f7a",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-50061f6f60#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-06ee7aeeac#evidence/0"
+    ],
+    "reason": "Both report OpenVLA on LIBERO-Spatial success rate with no stated setup difference; the earlier value is the finetuned result (82.6) and the newer re-evaluation reports 84.7, so the numbers disagree for the same claim."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/8f0a91e13a",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-6e38b82910#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-1f68e49cf2#evidence/0"
+    ],
+    "reason": "Same model (OpenVLA), same suite (LIBERO-Object), same metric; earlier 83.8 vs newer 88.4 with no differing setup stated."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/c9f8d2c208",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-3376feda20#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-1f268c2fff#evidence/0"
+    ],
+    "reason": "Same model, suite (LIBERO-Goal) and metric; 70.4 vs 79.2 with no setup difference indicated."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/9ff7ee4b34",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-cccff65bef#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-ed78b26039#evidence/0"
+    ],
+    "reason": "Same model, suite (LIBERO-Long) and metric; 45.7 vs 53.7 with no setup difference indicated."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/34caf03b00",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-d68655b693#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-7a05d065b2#evidence/0"
+    ],
+    "reason": "Same model (OpenVLA), LIBERO aggregate, and metric; 70.6 vs 76.5 with no stated setup difference."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/1d57572d68",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2504.19854-p9-2f83e360cd#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-f7fe008746#evidence/0"
+    ],
+    "reason": "NORA on LIBERO-Spatial, same metric; 85.6 vs 92.2 with no differing setup stated."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/67c537ff0a",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2504.19854-p9-8ebf671932#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-bca8e5aada#evidence/0"
+    ],
+    "reason": "NORA on LIBERO-Object, same metric; 87.8 vs 95.4 with no differing setup stated."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/95a007c857",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2504.19854-p9-e2191bba73#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-57bd0e4b9c#evidence/0"
+    ],
+    "reason": "NORA on LIBERO-Goal, same metric; 77.0 vs 89.4 with no differing setup stated."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/4f1bc70fe9",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2504.19854-p9-cada0f81c8#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-a365994228#evidence/0"
+    ],
+    "reason": "NORA on LIBERO-Long, same metric; 45.0 vs 74.6 with no differing setup stated."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/c116257247",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2504.19854-p9-97ed14a60c#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-0b141a4ddb#evidence/0"
+    ],
+    "reason": "NORA on LIBERO aggregate, same metric; 73.9 vs 87.9 with no differing setup stated."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/0f839bc90a",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-12f371ef58#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-1b8b0edbd8#evidence/0"
+    ],
+    "reason": "Earlier 97.6 is the original one-policy-per-suite OpenVLA-OFT result; newer 91.6 is for the same model and suite. Newer paper does not specify a different variant, so the disagreement is on the same claim."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/fcb387170d",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-54b8a8293b#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-1b8b0edbd8#evidence/0"
+    ],
+    "reason": "Earlier 97.8 is the single-policy-with-FiLM OFT result on LIBERO-Spatial; newer 91.6 is the same model and suite with no variant distinction given."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/8e5425b469",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-8c130460de#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-1b8b0edbd8#evidence/0"
+    ],
+    "reason": "Earlier 94.3 is OFT recipe trained from scratch; newer 91.6 reports the same model and suite without a differing variant, so the gap is a genuine disagreement."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/1ce1f6ae38",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-db5cbaae2c#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-1b8b0edbd8#evidence/0"
+    ],
+    "reason": "Earlier 97.7 is single policy without FiLM on LIBERO-Spatial; newer 91.6 for same model and suite with no stated variant difference."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/1affc0e680",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p6-90b77d7924#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-1b8b0edbd8#evidence/0"
+    ],
+    "reason": "Earlier 95.2 is a specific input ablation (third-person, wrist, proprio, language, unfiltered dataset); newer 91.6 gives no input or dataset specification, so the comparison is not on the same setup and is not a genuine conflict."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/828f8e8579",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p6-a59ae159d1#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-1b8b0edbd8#evidence/0"
+    ],
+    "reason": "Earlier 97.6 is the final OFT with additional inputs on a modified dataset; the newer paper reports 91.6 for the default OFT on the same suite with no specified variant, so this is not a clear like-for-like conflict."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/f3fe2048e0",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-6787d0f392#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-f6478d023b#evidence/0"
+    ],
+    "reason": "Earlier 98.2 is single policy with FiLM on LIBERO-Object; newer 95.3 is the same model and suite with no stated variant difference."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/4e50a6addc",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-aacfc38242#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-f6478d023b#evidence/0"
+    ],
+    "reason": "Earlier 98.4 is one policy per suite (original) on LIBERO-Object; newer 95.3 for same model and suite with no variant distinction."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/08d05ea576",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-b20fe2fb5b#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-f6478d023b#evidence/0"
+    ],
+    "reason": "Earlier 98.0 is single policy without FiLM on LIBERO-Object; newer 95.3 for the same model and suite with no variant distinction."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/81937f84fc",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-350e9b7f38#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-4a73c4df2b#evidence/0"
+    ],
+    "reason": "Earlier 91.7 is OFT recipe trained from scratch on LIBERO-Goal; newer 90.6 is the same model and suite with no variant distinction, so the disagreement is on the same claim (small gap)."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/d614d99539",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-410aeedc5d#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-4a73c4df2b#evidence/0"
+    ],
+    "reason": "Earlier 98.2 is single policy with FiLM on LIBERO-Goal; newer 90.6 is the same model and suite with no variant distinction."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/fbd8be66bb",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-d198025388#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-4a73c4df2b#evidence/0"
+    ],
+    "reason": "Earlier 96.1 is single policy without FiLM on LIBERO-Goal; newer 90.6 is the same model and suite with no stated variant difference."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/92df0ad829",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-f6c06e8dbf#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-4a73c4df2b#evidence/0"
+    ],
+    "reason": "Earlier 97.9 is one policy per suite (original) on LIBERO-Goal; newer 90.6 is the same model and suite with no variant distinction."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/d61600d750",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-235d2b6ada#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-c46c4c0a7c#evidence/0"
+    ],
+    "reason": "Earlier 93.8 is single policy with FiLM on LIBERO-Long; newer 86.5 is the same model and suite with no variant distinction."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/b3a505783f",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-53da61b5d3#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-c46c4c0a7c#evidence/0"
+    ],
+    "reason": "Earlier 94.5 is one policy per suite (original) on LIBERO-Long; newer 86.5 is the same model and suite with no variant distinction."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/9493206b27",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-ddc627c5a8#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-c46c4c0a7c#evidence/0"
+    ],
+    "reason": "Earlier 95.3 is single policy without FiLM on LIBERO-Long; newer 86.5 is the same model and suite with no stated variant difference."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/7bd2e0031c",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-9ac5f82cf0#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-25cf5f2da8#evidence/0"
+    ],
+    "reason": "Earlier 96.8 is single policy without FiLM across all suites; newer 91.0 is the aggregate LIBERO result for the same model with no variant distinction."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/fec0bc0360",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-a2955abda6#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-25cf5f2da8#evidence/0"
+    ],
+    "reason": "Earlier 97.1 is one policy per suite (original) aggregate; newer 91.0 is the same model and aggregate with no variant distinction."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/e708d211d8",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-faf5739d36#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-25cf5f2da8#evidence/0"
+    ],
+    "reason": "Earlier 97.0 is single policy with FiLM aggregate; newer 91.0 is the same model and aggregate with no stated variant difference."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/c33c24ae96",
+    "claim": "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/50",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/52"
+    ],
+    "reason": "Earlier statement says RL fine-tuning significantly enhances generalization over SFT; newer says OpenVLA shows extremely limited zero-shot generalization. This is a different setting (zero-shot vs post-RL), so it is not clearly the same property; however, the newer statement is about the base model's zero-shot generalization, which does not directly contradict the RL-tuned result. Not a direct dispute."
+   }
+  ],
+  "models": 12,
+  "datasets": 2,
+  "trained_on": 1,
+  "results": 60,
+  "contested": 30,
+  "dropped": 0
+ },
+ "rows_written": [
+  "papers/https://data.aegean.ai/vla/kz2206/papers/2509.09674",
+  "models/https://data.aegean.ai/vla/kz2206/models/simplevla-rl",
+  "models/https://data.aegean.ai/vla/kz2206/models/openvla-oft",
+  "models/https://data.aegean.ai/vla/kz2206/models/pi0",
+  "models/https://data.aegean.ai/vla/kz2206/models/grpo",
+  "models/https://data.aegean.ai/vla/kz2206/models/rdt-1b",
+  "models/https://data.aegean.ai/vla/kz2206/models/octo",
+  "models/https://data.aegean.ai/vla/kz2206/models/openvla",
+  "models/https://data.aegean.ai/vla/kz2206/models/dpo",
+  "models/https://data.aegean.ai/vla/kz2206/models/ppo",
+  "models/https://data.aegean.ai/vla/kz2206/models/univla",
+  "models/https://data.aegean.ai/vla/kz2206/models/nora",
+  "models/https://data.aegean.ai/vla/kz2206/models/pi0-fast",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/open-x-embodiment-dataset",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/agibot-alpha",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/openvla-oft--libero--fine-tuning",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-5cea8bd7fd",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-2abc7036bc",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-4aa0cceba5",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-afb64d5c44",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-1f05f81f14",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-06ee7aeeac",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-1f68e49cf2",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-1f268c2fff",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-ed78b26039",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-7a05d065b2",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-f7fe008746",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-bca8e5aada",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-57bd0e4b9c",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-a365994228",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-0b141a4ddb",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-5f7c33718a",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-0711426bf5",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-fc3ecf0f05",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-a091ed96c6",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-8c38723326",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-9e0b943a99",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-3be23d9dc1",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-bb5a3b4d33",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-89251559df",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-a505af37f4",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-f2eb911141",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-fb76cc8517",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-1b12809feb",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-3a390dad24",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-8d067e6a1e",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-1b8b0edbd8",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-f6478d023b",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-4a73c4df2b",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-c46c4c0a7c",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-25cf5f2da8",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-a922f834df",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-a5507ea160",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-c04dfe0994",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-f6252d5874",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-cba55dcafb",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p13-1384420c42",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p13-21ae171a94",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p13-7fd38178c0",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p13-b4e56bf41a",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p13-bc8881a067",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p13-e97e367091",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p13-01bda5c3ba",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p13-3afa54e5aa",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p13-143ff6a670",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p13-ebf9592cab",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p13-ce20d98aca",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p13-52a3ff22ce",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p13-c74b9c9988",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p13-fa1658daa7",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p13-7aeb5d3cc4",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p13-39ec395f99",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p13-32b2e6b6f6",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p13-8f0be05114",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p13-257784d3f4",
+  "results/https://data.aegean.ai/vla/kz2206/results/2509.09674-p13-dc06f3b7ca",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/58d3fa9f7a",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/8f0a91e13a",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/c9f8d2c208",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/9ff7ee4b34",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/34caf03b00",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/1d57572d68",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/67c537ff0a",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/95a007c857",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/4f1bc70fe9",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/c116257247",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/0f839bc90a",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/fcb387170d",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/8e5425b469",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/1ce1f6ae38",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/1affc0e680",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/828f8e8579",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/f3fe2048e0",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/4e50a6addc",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/08d05ea576",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/81937f84fc",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/d614d99539",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/fbd8be66bb",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/92df0ad829",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/d61600d750",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/b3a505783f",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/9493206b27",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/7bd2e0031c",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/fec0bc0360",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/e708d211d8",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/c33c24ae96"
+ ],
+ "contested": [
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/58d3fa9f7a",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-50061f6f60#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-06ee7aeeac#evidence/0"
+   ],
+   "reason": "Both report OpenVLA on LIBERO-Spatial success rate with no stated setup difference; the earlier value is the finetuned result (82.6) and the newer re-evaluation reports 84.7, so the numbers disagree for the same claim."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/8f0a91e13a",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-6e38b82910#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-1f68e49cf2#evidence/0"
+   ],
+   "reason": "Same model (OpenVLA), same suite (LIBERO-Object), same metric; earlier 83.8 vs newer 88.4 with no differing setup stated."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/c9f8d2c208",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-3376feda20#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-1f268c2fff#evidence/0"
+   ],
+   "reason": "Same model, suite (LIBERO-Goal) and metric; 70.4 vs 79.2 with no setup difference indicated."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/9ff7ee4b34",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-cccff65bef#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-ed78b26039#evidence/0"
+   ],
+   "reason": "Same model, suite (LIBERO-Long) and metric; 45.7 vs 53.7 with no setup difference indicated."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/34caf03b00",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-d68655b693#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-7a05d065b2#evidence/0"
+   ],
+   "reason": "Same model (OpenVLA), LIBERO aggregate, and metric; 70.6 vs 76.5 with no stated setup difference."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/1d57572d68",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2504.19854-p9-2f83e360cd#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-f7fe008746#evidence/0"
+   ],
+   "reason": "NORA on LIBERO-Spatial, same metric; 85.6 vs 92.2 with no differing setup stated."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/67c537ff0a",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2504.19854-p9-8ebf671932#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-bca8e5aada#evidence/0"
+   ],
+   "reason": "NORA on LIBERO-Object, same metric; 87.8 vs 95.4 with no differing setup stated."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/95a007c857",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2504.19854-p9-e2191bba73#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-57bd0e4b9c#evidence/0"
+   ],
+   "reason": "NORA on LIBERO-Goal, same metric; 77.0 vs 89.4 with no differing setup stated."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/4f1bc70fe9",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2504.19854-p9-cada0f81c8#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-a365994228#evidence/0"
+   ],
+   "reason": "NORA on LIBERO-Long, same metric; 45.0 vs 74.6 with no differing setup stated."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/c116257247",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2504.19854-p9-97ed14a60c#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-0b141a4ddb#evidence/0"
+   ],
+   "reason": "NORA on LIBERO aggregate, same metric; 73.9 vs 87.9 with no differing setup stated."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/0f839bc90a",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-12f371ef58#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-1b8b0edbd8#evidence/0"
+   ],
+   "reason": "Earlier 97.6 is the original one-policy-per-suite OpenVLA-OFT result; newer 91.6 is for the same model and suite. Newer paper does not specify a different variant, so the disagreement is on the same claim."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/fcb387170d",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-54b8a8293b#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-1b8b0edbd8#evidence/0"
+   ],
+   "reason": "Earlier 97.8 is the single-policy-with-FiLM OFT result on LIBERO-Spatial; newer 91.6 is the same model and suite with no variant distinction given."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/8e5425b469",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-8c130460de#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-1b8b0edbd8#evidence/0"
+   ],
+   "reason": "Earlier 94.3 is OFT recipe trained from scratch; newer 91.6 reports the same model and suite without a differing variant, so the gap is a genuine disagreement."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/1ce1f6ae38",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-db5cbaae2c#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-1b8b0edbd8#evidence/0"
+   ],
+   "reason": "Earlier 97.7 is single policy without FiLM on LIBERO-Spatial; newer 91.6 for same model and suite with no stated variant difference."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/1affc0e680",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p6-90b77d7924#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-1b8b0edbd8#evidence/0"
+   ],
+   "reason": "Earlier 95.2 is a specific input ablation (third-person, wrist, proprio, language, unfiltered dataset); newer 91.6 gives no input or dataset specification, so the comparison is not on the same setup and is not a genuine conflict."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/828f8e8579",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p6-a59ae159d1#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-1b8b0edbd8#evidence/0"
+   ],
+   "reason": "Earlier 97.6 is the final OFT with additional inputs on a modified dataset; the newer paper reports 91.6 for the default OFT on the same suite with no specified variant, so this is not a clear like-for-like conflict."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/f3fe2048e0",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-6787d0f392#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-f6478d023b#evidence/0"
+   ],
+   "reason": "Earlier 98.2 is single policy with FiLM on LIBERO-Object; newer 95.3 is the same model and suite with no stated variant difference."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/4e50a6addc",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-aacfc38242#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-f6478d023b#evidence/0"
+   ],
+   "reason": "Earlier 98.4 is one policy per suite (original) on LIBERO-Object; newer 95.3 for same model and suite with no variant distinction."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/08d05ea576",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-b20fe2fb5b#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-f6478d023b#evidence/0"
+   ],
+   "reason": "Earlier 98.0 is single policy without FiLM on LIBERO-Object; newer 95.3 for the same model and suite with no variant distinction."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/81937f84fc",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-350e9b7f38#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-4a73c4df2b#evidence/0"
+   ],
+   "reason": "Earlier 91.7 is OFT recipe trained from scratch on LIBERO-Goal; newer 90.6 is the same model and suite with no variant distinction, so the disagreement is on the same claim (small gap)."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/d614d99539",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-410aeedc5d#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-4a73c4df2b#evidence/0"
+   ],
+   "reason": "Earlier 98.2 is single policy with FiLM on LIBERO-Goal; newer 90.6 is the same model and suite with no variant distinction."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/fbd8be66bb",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-d198025388#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-4a73c4df2b#evidence/0"
+   ],
+   "reason": "Earlier 96.1 is single policy without FiLM on LIBERO-Goal; newer 90.6 is the same model and suite with no stated variant difference."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/92df0ad829",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-f6c06e8dbf#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-4a73c4df2b#evidence/0"
+   ],
+   "reason": "Earlier 97.9 is one policy per suite (original) on LIBERO-Goal; newer 90.6 is the same model and suite with no variant distinction."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/d61600d750",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-235d2b6ada#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-c46c4c0a7c#evidence/0"
+   ],
+   "reason": "Earlier 93.8 is single policy with FiLM on LIBERO-Long; newer 86.5 is the same model and suite with no variant distinction."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/b3a505783f",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-53da61b5d3#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-c46c4c0a7c#evidence/0"
+   ],
+   "reason": "Earlier 94.5 is one policy per suite (original) on LIBERO-Long; newer 86.5 is the same model and suite with no variant distinction."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/9493206b27",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-ddc627c5a8#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-c46c4c0a7c#evidence/0"
+   ],
+   "reason": "Earlier 95.3 is single policy without FiLM on LIBERO-Long; newer 86.5 is the same model and suite with no stated variant difference."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/7bd2e0031c",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-9ac5f82cf0#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-25cf5f2da8#evidence/0"
+   ],
+   "reason": "Earlier 96.8 is single policy without FiLM across all suites; newer 91.0 is the aggregate LIBERO result for the same model with no variant distinction."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/fec0bc0360",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-a2955abda6#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-25cf5f2da8#evidence/0"
+   ],
+   "reason": "Earlier 97.1 is one policy per suite (original) aggregate; newer 91.0 is the same model and aggregate with no variant distinction."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/e708d211d8",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2502.19645-p23-faf5739d36#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2509.09674-p10-25cf5f2da8#evidence/0"
+   ],
+   "reason": "Earlier 97.0 is single policy with FiLM aggregate; newer 91.0 is the same model and aggregate with no stated variant difference."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/c33c24ae96",
+   "claim": "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/50",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/52"
+   ],
+   "reason": "Earlier statement says RL fine-tuning significantly enhances generalization over SFT; newer says OpenVLA shows extremely limited zero-shot generalization. This is a different setting (zero-shot vs post-RL), so it is not clearly the same property; however, the newer statement is about the base model's zero-shot generalization, which does not directly contradict the RL-tuned result. Not a direct dispute."
+  }
+ ],
+ "dropped": [],
+ "check_errors": []
+}

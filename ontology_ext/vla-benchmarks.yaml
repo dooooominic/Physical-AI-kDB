@@ -1,0 +1,58 @@
+# Ontology extension (team kz2206): evaluation suites of CALVIN and SIMPLER, so results measured
+# under different splits or evaluation protocols are never compared with each other.
+# Every term is narrower than a seed benchmark term of the robotics ontology.
+
+domain: vla-benchmarks
+base_iri: https://kdb.aegean.ai/vla/kz2206/vla-benchmarks/
+title: VLA benchmark suites
+description: Evaluation splits of CALVIN and evaluation protocols of SIMPLER; a specialization of the robotics ontology.
+extends: [robotics]
+papers:
+  calvin: '2112.03227'      # CALVIN
+  simpler: '2405.05941'     # SIMPLER
+
+terms:
+  - slug: calvin-single-environment
+    kind: benchmarks
+    pref_label: CALVIN single environment (D to D)
+    alt_labels: [D→D, D->D, CALVIN D-D, single environment]
+    broader: [robotics/benchmarks/calvin]
+    scope:
+      - text: In the single-environment split a policy is trained and evaluated in the same environment.
+        quote: {paper: calvin, page: 5, text: "Single Environment: Training in a single environment and evaluating the policy in the same environment."}
+
+  - slug: calvin-multi-environment
+    kind: benchmarks
+    pref_label: CALVIN multi environment (ABCD to D)
+    alt_labels: [ABCD→D, ABCD->D, CALVIN ABCD-D, multi environment]
+    broader: [robotics/benchmarks/calvin]
+    scope:
+      - text: In the multi-environment split a policy is trained in all four environments and evaluated in one of them.
+        quote: {paper: calvin, page: 5, text: "Multi Environment: Training in all four environments and evaluating the policy in one of them."}
+
+  - slug: calvin-zero-shot
+    kind: benchmarks
+    pref_label: CALVIN zero-shot multi environment (ABC to D)
+    alt_labels: [ABC→D, ABC->D, CALVIN ABC-D, zero-shot multi environment]
+    broader: [robotics/benchmarks/calvin]
+    scope:
+      - text: In the zero-shot split a policy is trained in three environments and evaluated in the fourth, unseen one.
+        quote: {paper: calvin, page: 5, text: "we include a challenging zero-shot evaluation by training in three environments and evaluating the policy in the fourth unseen one."}
+
+  - slug: simpler-visual-matching
+    kind: benchmarks
+    pref_label: SIMPLER Visual Matching
+    alt_labels: [Visual Matching, VM, SIMPLER-VM, VisMatch]
+    broader: [robotics/benchmarks/simpler]
+    scope:
+      - text: Visual Matching is the main SIMPLER evaluation protocol, which matches simulated visuals to the real setup.
+        quote: {paper: simpler, page: 6, text: "We empirically compare this randomization approach, which we denote as Variant Aggregation, to our main Visual Matching method in Section VI."}
+
+  - slug: simpler-variant-aggregation
+    kind: benchmarks
+    pref_label: SIMPLER Variant Aggregation
+    alt_labels: [Variant Aggregation, VA, SIMPLER-VA, VarAgg]
+    broader: [robotics/benchmarks/simpler]
+    scope:
+      - text: Variant Aggregation is a SIMPLER protocol that averages over randomized visual variants of a scene.
+        quote: {paper: simpler, page: 6, text: "We empirically compare this randomization approach, which we denote as Variant Aggregation, to our main Visual Matching method in Section VI."}

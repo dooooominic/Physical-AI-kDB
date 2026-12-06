@@ -1,0 +1,151 @@
+{
+ "paper": "2503.22020",
+ "lake_snapshot_after": 141,
+ "stats": {
+  "input_tokens": 129419,
+  "output_tokens": 9147,
+  "requests": 8,
+  "contested_detail": [
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/4e496540c8",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-d68655b693#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-b68ae5e81b#evidence/0"
+    ],
+    "reason": "Both rows report OpenVLA fine-tuned on LIBERO overall success rate, same metric, but values differ (70.6 vs 76.5). The newer paper re-evaluates the same model under the same benchmark, so the discrepancy is a genuine conflict unless the protocol differs, which the titles do not show."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/3753f4f687",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-50061f6f60#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-ff2886f192#evidence/0"
+    ],
+    "reason": "Same model (OpenVLA fine-tuned), same LIBERO-Spatial suite and success-rate metric; 82.6 vs 84.7 is a genuine disagreement in re-evaluated numbers."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/0b5b29727f",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-6e38b82910#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-3c401ca19e#evidence/0"
+    ],
+    "reason": "Same model, fine-tuned, LIBERO-Object, success rate; 83.8 vs 88.4 is a genuine disagreement."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/38b1fa0063",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-3376feda20#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-68a849370b#evidence/0"
+    ],
+    "reason": "Same model, fine-tuned, LIBERO-Goal, success rate; 70.4 vs 79.2 is a genuine disagreement."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/ba21557e2f",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-cccff65bef#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-4b83e7af92#evidence/0"
+    ],
+    "reason": "Same model, fine-tuned, LIBERO-Long, success rate; 45.7 vs 53.7 is a genuine disagreement."
+   }
+  ],
+  "models": 7,
+  "datasets": 5,
+  "trained_on": 5,
+  "results": 20,
+  "contested": 5,
+  "dropped": 4
+ },
+ "rows_written": [
+  "papers/https://data.aegean.ai/vla/kz2206/papers/2503.22020",
+  "models/https://data.aegean.ai/vla/kz2206/models/cot-vla",
+  "models/https://data.aegean.ai/vla/kz2206/models/vila-u",
+  "models/https://data.aegean.ai/vla/kz2206/models/openvla",
+  "models/https://data.aegean.ai/vla/kz2206/models/octo",
+  "models/https://data.aegean.ai/vla/kz2206/models/diffusion-policy",
+  "models/https://data.aegean.ai/vla/kz2206/models/susie",
+  "models/https://data.aegean.ai/vla/kz2206/models/cot-vla-7b",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/open-x-embodiment-dataset",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/epic-kitchens",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/something-something-v2",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/bridgedata-v2",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/libero",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/cot-vla--open-x-embodiment-dataset--pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/cot-vla--something-something-v2--pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/cot-vla--bridgedata-v2--fine-tuning",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/cot-vla--epic-kitchens--pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/cot-vla--libero--fine-tuning",
+  "results/https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-0bfae0590c",
+  "results/https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-acf05f20de",
+  "results/https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-6887657203",
+  "results/https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-c39aaff27b",
+  "results/https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-6442b94208",
+  "results/https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-904268b6df",
+  "results/https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-0ed7c2818d",
+  "results/https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-0fc7d4fb08",
+  "results/https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-180cf57a8d",
+  "results/https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-2aab2830e6",
+  "results/https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-b68ae5e81b",
+  "results/https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-ff2886f192",
+  "results/https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-3c401ca19e",
+  "results/https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-68a849370b",
+  "results/https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-4b83e7af92",
+  "results/https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-e8b5d10e7d",
+  "results/https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-8a69514a66",
+  "results/https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-e699d3678b",
+  "results/https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-583679dc2d",
+  "results/https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-8b86604c5b",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/4e496540c8",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/3753f4f687",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/0b5b29727f",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/38b1fa0063",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/ba21557e2f"
+ ],
+ "contested": [
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/4e496540c8",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-d68655b693#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-b68ae5e81b#evidence/0"
+   ],
+   "reason": "Both rows report OpenVLA fine-tuned on LIBERO overall success rate, same metric, but values differ (70.6 vs 76.5). The newer paper re-evaluates the same model under the same benchmark, so the discrepancy is a genuine conflict unless the protocol differs, which the titles do not show."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/3753f4f687",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-50061f6f60#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-ff2886f192#evidence/0"
+   ],
+   "reason": "Same model (OpenVLA fine-tuned), same LIBERO-Spatial suite and success-rate metric; 82.6 vs 84.7 is a genuine disagreement in re-evaluated numbers."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/0b5b29727f",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-6e38b82910#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-3c401ca19e#evidence/0"
+   ],
+   "reason": "Same model, fine-tuned, LIBERO-Object, success rate; 83.8 vs 88.4 is a genuine disagreement."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/38b1fa0063",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-3376feda20#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-68a849370b#evidence/0"
+   ],
+   "reason": "Same model, fine-tuned, LIBERO-Goal, success rate; 70.4 vs 79.2 is a genuine disagreement."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/ba21557e2f",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p21-cccff65bef#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2503.22020-p5-4b83e7af92#evidence/0"
+   ],
+   "reason": "Same model, fine-tuned, LIBERO-Long, success rate; 45.7 vs 53.7 is a genuine disagreement."
+  }
+ ],
+ "dropped": [
+  "models: the quote is not word for word on page 5 (or anywhere in the paper): 'Octo fine-tuned 75.1 \u00b1 0.6% 78.9 \u00b1 1.0% 85.7 \u00b1 0.9% 84.6 \u00b1 0.9% 51.1 \u00b1 1.3%'",
+  "models: the quote is not word for word on page 5 (or anywhere in the paper): 'Diffusion Policy 72.4 \u00b1 0.7% 78.3 \u00b1 1.1% 92.5 \u00b1 0.7% 68.3 \u00b1 1.2% 50.5 \u00b1 1.3%'",
+  "datasets: the quote is not word for word on page 8 (or anywhere in the paper): 'pretraining VILA-U on the OpenX dataset augmented with action-less video'",
+  "trained_on: the quote is not word for word on page 8 (or anywhere in the paper): 'pretraining VILA-U on the OpenX dataset augmented with action-'"
+ ],
+ "check_errors": []
+}

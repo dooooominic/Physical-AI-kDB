@@ -1,0 +1,50 @@
+{
+ "paper": "2310.08864",
+ "lake_snapshot_after": 58,
+ "stats": {
+  "input_tokens": 52321,
+  "output_tokens": 2679,
+  "requests": 3,
+  "contested_detail": [
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/1151a0ee85",
+    "claim": "https://data.aegean.ai/vla/kz2206/models/rt-1#evidence/3",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/models/rt-1#evidence/12"
+    ],
+    "reason": "Earlier statement says RT-1 significantly outperforms prior models across each category; newer statement says RT-1-X does not outperform the RT-1 baseline trained only on embodiment-specific data. These concern different comparisons (RT-1-X vs RT-1 baseline, not RT-1 vs prior models), so this is not a direct contradiction of the same property and is not a clear dispute."
+   }
+  ],
+  "models": 3,
+  "datasets": 3,
+  "trained_on": 3,
+  "results": 0,
+  "contested": 1,
+  "dropped": 0
+ },
+ "rows_written": [
+  "papers/https://data.aegean.ai/vla/kz2206/papers/2310.08864",
+  "models/https://data.aegean.ai/vla/kz2206/models/rt-x",
+  "models/https://data.aegean.ai/vla/kz2206/models/rt-1",
+  "models/https://data.aegean.ai/vla/kz2206/models/rt-2",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/open-x-embodiment-dataset",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/bridgedata-v2",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/bridgedata",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/rt-x--open-x-embodiment-dataset--co-training",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/rt-2--open-x-embodiment-dataset--co-training",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/rt-x--bridgedata--co-training",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/1151a0ee85"
+ ],
+ "contested": [
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/1151a0ee85",
+   "claim": "https://data.aegean.ai/vla/kz2206/models/rt-1#evidence/3",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/models/rt-1#evidence/12"
+   ],
+   "reason": "Earlier statement says RT-1 significantly outperforms prior models across each category; newer statement says RT-1-X does not outperform the RT-1 baseline trained only on embodiment-specific data. These concern different comparisons (RT-1-X vs RT-1 baseline, not RT-1 vs prior models), so this is not a direct contradiction of the same property and is not a clear dispute."
+  }
+ ],
+ "dropped": [],
+ "check_errors": []
+}

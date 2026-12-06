@@ -1,0 +1,29 @@
+{
+ "paper": "2304.13705",
+ "lake_snapshot_after": 36,
+ "stats": {
+  "input_tokens": 71448,
+  "output_tokens": 2910,
+  "requests": 5,
+  "contested_detail": [],
+  "models": 5,
+  "datasets": 0,
+  "trained_on": 0,
+  "results": 0,
+  "contested": 0,
+  "dropped": 1
+ },
+ "rows_written": [
+  "papers/https://data.aegean.ai/vla/kz2206/papers/2304.13705",
+  "models/https://data.aegean.ai/vla/kz2206/models/act",
+  "models/https://data.aegean.ai/vla/kz2206/models/bet",
+  "models/https://data.aegean.ai/vla/kz2206/models/bc-convmlp",
+  "models/https://data.aegean.ai/vla/kz2206/models/vinn",
+  "models/https://data.aegean.ai/vla/kz2206/models/rt-1"
+ ],
+ "contested": [],
+ "dropped": [
+  "models: the quote 'Hyperparameters of RT-1.' is a fragment; quote a whole sentence or clause (5+ words) that states the fact"
+ ],
+ "check_errors": []
+}

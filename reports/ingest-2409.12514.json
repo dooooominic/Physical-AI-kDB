@@ -1,0 +1,65 @@
+{
+ "paper": "2409.12514",
+ "lake_snapshot_after": 118,
+ "stats": {
+  "input_tokens": 39200,
+  "output_tokens": 2851,
+  "requests": 2,
+  "contested_detail": [
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/01954c374c",
+    "claim": "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/8",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/18"
+    ],
+    "reason": "Earlier says fine-tuned OpenVLA clearly outperforms fine-tuned Octo; newer says OpenVLA performs slightly better than the newer paper's approach. Different comparison target (newer paper's own method), not the same property contradicted directly."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/6304a2fbe1",
+    "claim": "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/4",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/17"
+    ],
+    "reason": "Earlier papers report OpenVLA as a strong 7B model with high success; newer paper reports OpenVLA fails in every trial, which directly contradicts the claimed task performance."
+   }
+  ],
+  "models": 5,
+  "datasets": 1,
+  "trained_on": 1,
+  "results": 0,
+  "contested": 2,
+  "dropped": 0
+ },
+ "rows_written": [
+  "papers/https://data.aegean.ai/vla/kz2206/papers/2409.12514",
+  "models/https://data.aegean.ai/vla/kz2206/models/tinyvla",
+  "models/https://data.aegean.ai/vla/kz2206/models/openvla",
+  "models/https://data.aegean.ai/vla/kz2206/models/diffusion-policy",
+  "models/https://data.aegean.ai/vla/kz2206/models/act",
+  "models/https://data.aegean.ai/vla/kz2206/models/paligemma",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/open-x-embodiment-dataset",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/openvla--open-x-embodiment-dataset--pretraining",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/01954c374c",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/6304a2fbe1"
+ ],
+ "contested": [
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/01954c374c",
+   "claim": "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/8",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/18"
+   ],
+   "reason": "Earlier says fine-tuned OpenVLA clearly outperforms fine-tuned Octo; newer says OpenVLA performs slightly better than the newer paper's approach. Different comparison target (newer paper's own method), not the same property contradicted directly."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/6304a2fbe1",
+   "claim": "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/4",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/17"
+   ],
+   "reason": "Earlier papers report OpenVLA as a strong 7B model with high success; newer paper reports OpenVLA fails in every trial, which directly contradicts the claimed task performance."
+  }
+ ],
+ "dropped": [],
+ "check_errors": []
+}

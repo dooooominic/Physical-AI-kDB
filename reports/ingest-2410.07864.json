@@ -1,0 +1,47 @@
+{
+ "paper": "2410.07864",
+ "lake_snapshot_after": 97,
+ "stats": {
+  "input_tokens": 139725,
+  "output_tokens": 7978,
+  "requests": 9,
+  "contested_detail": [],
+  "models": 6,
+  "datasets": 8,
+  "trained_on": 8,
+  "results": 0,
+  "contested": 0,
+  "dropped": 2
+ },
+ "rows_written": [
+  "papers/https://data.aegean.ai/vla/kz2206/papers/2410.07864",
+  "models/https://data.aegean.ai/vla/kz2206/models/rdt-1b",
+  "models/https://data.aegean.ai/vla/kz2206/models/openvla",
+  "models/https://data.aegean.ai/vla/kz2206/models/octo",
+  "models/https://data.aegean.ai/vla/kz2206/models/act",
+  "models/https://data.aegean.ai/vla/kz2206/models/siglip",
+  "models/https://data.aegean.ai/vla/kz2206/models/t5-xxl",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/open-x-embodiment-dataset",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/rdt-bimanual-fine-tuning-dataset",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/rt-1-robot-demonstration-dataset",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/droid",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/mobile-aloha-dataset",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/bridgedata-v2",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/rdt-fine-tuning-dataset-mobile-aloha",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/calvin-dataset",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/rdt-1b--open-x-embodiment-dataset--cross-embodiment-pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/rdt-1b--rdt-bimanual-fine-tuning-dataset--fine-tuning",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/rdt-1b--rdt-fine-tuning-dataset-mobile-aloha--fine-tuning",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/rdt-1b--open-x-embodiment-dataset--pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/rdt-1b--bridgedata-v2--pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/rdt-1b--droid--pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/rdt-1b--rt-1-robot-demonstration-dataset--pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/rdt-1b--calvin-dataset--pretraining"
+ ],
+ "contested": [],
+ "dropped": [
+  "models: the quote 'Zhao et al., 2023' is a fragment; quote a whole sentence or clause (5+ words) that states the fact",
+  "trained_on: the quote is not word for word on page 2 (or anywhere in the paper): 'we pre-train the RDT model on the largest collection of multi-robot datasets to date'"
+ ],
+ "check_errors": []
+}

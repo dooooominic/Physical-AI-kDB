@@ -1,0 +1,64 @@
+{
+ "paper": "2410.24164",
+ "lake_snapshot_after": 133,
+ "stats": {
+  "input_tokens": 114536,
+  "output_tokens": 5501,
+  "requests": 6,
+  "contested_detail": [
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/95ff65b9d2",
+    "claim": "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/17",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/26"
+    ],
+    "reason": "Earlier statement says OpenVLA fails in every trial; newer statement says OpenVLA struggles on these tasks. This agrees with (does not contradict) the earlier failure claim, so it is not a dispute. Included only if considered a supersession; it is not, so no dispute here."
+   }
+  ],
+  "models": 7,
+  "datasets": 5,
+  "trained_on": 7,
+  "results": 0,
+  "contested": 1,
+  "dropped": 3
+ },
+ "rows_written": [
+  "papers/https://data.aegean.ai/vla/kz2206/papers/2410.24164",
+  "models/https://data.aegean.ai/vla/kz2206/models/paligemma",
+  "models/https://data.aegean.ai/vla/kz2206/models/pi0-small",
+  "models/https://data.aegean.ai/vla/kz2206/models/pi0",
+  "models/https://data.aegean.ai/vla/kz2206/models/openvla",
+  "models/https://data.aegean.ai/vla/kz2206/models/octo",
+  "models/https://data.aegean.ai/vla/kz2206/models/act",
+  "models/https://data.aegean.ai/vla/kz2206/models/diffusion-policy",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/pi-dataset-dexterous-manipulation-data",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/open-x-embodiment-dataset",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/droid",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/pi0-dexterous-manipulation-dataset",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/bridgedata-v2",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/pi0--open-x-embodiment-dataset--pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/pi0--pi-dataset-dexterous-manipulation-data--pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/pi0--open-x-embodiment-dataset--co-training",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/openvla--open-x-embodiment-dataset--pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/pi0--pi0-dexterous-manipulation-dataset--pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/pi0--droid--pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/pi0--bridgedata-v2--pretraining",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/95ff65b9d2"
+ ],
+ "contested": [
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/95ff65b9d2",
+   "claim": "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/17",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/26"
+   ],
+   "reason": "Earlier statement says OpenVLA fails in every trial; newer statement says OpenVLA struggles on these tasks. This agrees with (does not contradict) the earlier failure claim, so it is not a dispute. Included only if considered a supersession; it is not, so no dispute here."
+  }
+ ],
+ "dropped": [
+  "models: the quote is not word for word on page 1 (or anywhere in the paper): 'We propose a novel flow matching architecture built on top of a pre-trained vision-language model (VLM) to inherit Internet-scale semantic knowledge.'",
+  "models: the quote is not word for word on page 7 (or anywhere in the paper): 'Finally, we include a comparison to the \u03c0 -small model described in Section IV, which can be viewed as a scaled-down version of our model without VLM pre-training.'",
+  "findings: the quote is not word for word on page 9 (or anywhere in the paper): 'the language following accuracy of \u03c0 is significantly better than that of \u03c0 -small.'"
+ ],
+ "check_errors": []
+}

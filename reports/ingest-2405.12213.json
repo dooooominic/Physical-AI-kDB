@@ -1,0 +1,30 @@
+{
+ "paper": "2405.12213",
+ "lake_snapshot_after": 83,
+ "stats": {
+  "input_tokens": 128440,
+  "output_tokens": 5370,
+  "requests": 8,
+  "contested_detail": [],
+  "models": 5,
+  "datasets": 2,
+  "trained_on": 1,
+  "results": 0,
+  "contested": 0,
+  "dropped": 0
+ },
+ "rows_written": [
+  "papers/https://data.aegean.ai/vla/kz2206/papers/2405.12213",
+  "models/https://data.aegean.ai/vla/kz2206/models/rt-x",
+  "models/https://data.aegean.ai/vla/kz2206/models/robocat",
+  "models/https://data.aegean.ai/vla/kz2206/models/gnm",
+  "models/https://data.aegean.ai/vla/kz2206/models/octo",
+  "models/https://data.aegean.ai/vla/kz2206/models/vc-1",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/open-x-embodiment-dataset",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/bridgedata-v2",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/octo--open-x-embodiment-dataset--pretraining"
+ ],
+ "contested": [],
+ "dropped": [],
+ "check_errors": []
+}

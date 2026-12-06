@@ -1,0 +1,484 @@
+{
+ "paper": "2501.15830",
+ "lake_snapshot_after": 206,
+ "stats": {
+  "input_tokens": 258727,
+  "output_tokens": 43252,
+  "requests": 14,
+  "contested_detail": [
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/9f26c735d9",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-ab514e1d58#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-c8273dfe06#evidence/0"
+    ],
+    "reason": "TraceVLA on Visual Matching: 2412.10345 reports 57 and 2501.15830 reports 28 for the same model, same benchmark and metric. Both rows are labeled Visual Matching, so this is a real disagreement, though the two entries are a re-evaluation of the same model."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/78286a902d",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-4f1e5dc758#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-ad041cf887#evidence/0"
+    ],
+    "reason": "TraceVLA on Visual Matching: 2412.10345 reports 57 and 2501.15830 reports 53.7 for the same model and metric with the same label. Genuine numeric disagreement."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/2700eb4319",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-4f1e5dc758#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-315cd5ae6a#evidence/0"
+    ],
+    "reason": "TraceVLA on Visual Matching: 2412.10345 reports 28 and 2501.15830 reports 53.7 under the same label and metric. Genuine disagreement."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/93094456e2",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-934dad0400#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-315cd5ae6a#evidence/0"
+    ],
+    "reason": "TraceVLA on Visual Matching: 2412.10345 reports 28 and 2501.15830 reports 57 under the same label and metric. Genuine disagreement."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/3b70de5263",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-f68b5a75b3#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-e0b231c376#evidence/0"
+    ],
+    "reason": "RT-X on Visual Matching: 2412.10345 reports 55 and 2501.15830 reports 56.7 under the same label and metric. Genuine numeric disagreement."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/1d077f1e2f",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-13a0e1593f#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-e0b231c376#evidence/0"
+    ],
+    "reason": "RT-X on Visual Matching: 2412.10345 reports 52.8 and 2501.15830 reports 56.7 under the same label and metric. Genuine disagreement."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/3140be525d",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-5fe4e0e392#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-e0b231c376#evidence/0"
+    ],
+    "reason": "RT-X on Visual Matching: 2412.10345 reports 22.5 and 2501.15830 reports 56.7 under the same label and metric. Genuine disagreement."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/9c86576313",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-b364feab32#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-e0b231c376#evidence/0"
+    ],
+    "reason": "RT-X on Visual Matching: 2412.10345 reports 45.8 and 2501.15830 reports 56.7 under the same label and metric. Genuine disagreement."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/2379751bd3",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-13a0e1593f#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-5a8d754c4f#evidence/0"
+    ],
+    "reason": "RT-X on Visual Matching: 2412.10345 reports 55 and 2501.15830 reports 31.7 under the same label and metric. Genuine disagreement."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/f2d7b7ef62",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-5fe4e0e392#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-5a8d754c4f#evidence/0"
+    ],
+    "reason": "RT-X on Visual Matching: 2412.10345 reports 52.8 and 2501.15830 reports 31.7 under the same label and metric. Genuine disagreement."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/1a73517ae1",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-b364feab32#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-5a8d754c4f#evidence/0"
+    ],
+    "reason": "RT-X on Visual Matching: 2412.10345 reports 22.5 and 2501.15830 reports 31.7 under the same label and metric. Genuine disagreement."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/f38a1f5f2a",
+    "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-da081ed5b8#evidence/0",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-5a8d754c4f#evidence/0"
+    ],
+    "reason": "RT-X on Visual Matching: 2412.10345 reports 45.8 and 2501.15830 reports 31.7 under the same label and metric. Genuine disagreement."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/7303e21777",
+    "claim": "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/18",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/59"
+    ],
+    "reason": "Earlier says OpenVLA performs slightly better than the (unnamed) approach; newer says the paper's method significantly outperforms OpenVLA (72.7% vs 54.5%). This is a direct reversal of the relative performance of the same model."
+   },
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/e3d8a94381",
+    "claim": "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/3",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/59"
+    ],
+    "reason": "Earlier claims a 59.1% margin over OpenVLA in success rate; newer reports a 18.2-point gap (72.7% vs 54.5%) in a different evaluation. Not the same measurement, so this is weak; kept only as context, not a dispute."
+   }
+  ],
+  "models": 16,
+  "datasets": 5,
+  "trained_on": 9,
+  "results": 189,
+  "contested": 14,
+  "dropped": 2
+ },
+ "rows_written": [
+  "papers/https://data.aegean.ai/vla/kz2206/papers/2501.15830",
+  "models/https://data.aegean.ai/vla/kz2206/models/openvla",
+  "models/https://data.aegean.ai/vla/kz2206/models/rt-2",
+  "models/https://data.aegean.ai/vla/kz2206/models/octo",
+  "models/https://data.aegean.ai/vla/kz2206/models/rdt-1b",
+  "models/https://data.aegean.ai/vla/kz2206/models/cogact",
+  "models/https://data.aegean.ai/vla/kz2206/models/tracevla",
+  "models/https://data.aegean.ai/vla/kz2206/models/pi0",
+  "models/https://data.aegean.ai/vla/kz2206/models/rt-1",
+  "models/https://data.aegean.ai/vla/kz2206/models/hpt",
+  "models/https://data.aegean.ai/vla/kz2206/models/robovlm",
+  "models/https://data.aegean.ai/vla/kz2206/models/rt-x",
+  "models/https://data.aegean.ai/vla/kz2206/models/diffusion-policy",
+  "models/https://data.aegean.ai/vla/kz2206/models/spatialvla",
+  "models/https://data.aegean.ai/vla/kz2206/models/paligemma2",
+  "models/https://data.aegean.ai/vla/kz2206/models/rt-1-15",
+  "models/https://data.aegean.ai/vla/kz2206/models/pi0-bf16-uniform",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/open-x-embodiment-dataset",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/droid",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/rh20t",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/bridgedata-v2",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/rt-1-robot-demonstration-dataset",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/spatialvla--open-x-embodiment-dataset--pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/spatialvla--droid--pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/spatialvla--rh20t--pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/spatialvla--open-x-embodiment-dataset--cross-embodiment-pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/spatialvla--bridgedata-v2--fine-tuning",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/spatialvla--kuka-bin-picking-data-qt-opt--pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/spatialvla--bridgedata-v2--pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/spatialvla--rt-1-robot-demonstration-dataset--pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/openvla--open-x-embodiment-dataset--fine-tuning",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-b58725b0a2",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-b08bcfb529",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-bf305bf9ac",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-7bd4d28503",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-d4fe55705a",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-6762e67fc2",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-57e1732ed8",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-84001a868c",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-c8273dfe06",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-8106fd0de3",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-50035e08ae",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-d3dc5efea4",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-ad041cf887",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-315cd5ae6a",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-e1dfcd7bec",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-e0b231c376",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-5a8d754c4f",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-0a56b17f3b",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-a445353ddd",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-21a6103c41",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-2d5a804a51",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-1c65cc9c6a",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-e65d814066",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-0f18d4dc33",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-eb1fd61a5e",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-9b34d8e2a6",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-afc5c04e74",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-330b9ff8ca",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-4ab600b2e7",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-c9f0719fd4",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-2f0ca03315",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-66b98de777",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-8e1e83bb01",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-b9f8356020",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-1ce5dee5b2",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-6557ac9bd5",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-ee9de3e38b",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-6033ba851e",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-cceec2c2d7",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-0079a1c91c",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-bc6260297b",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-664ebd8438",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p8-6ef8022d1b",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p8-1bfd1ab779",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p8-580527acac",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p8-3a263d6af0",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p8-5b025b0b78",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p8-3636b90e70",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p8-f6a944de82",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p8-338a453cb8",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p8-d7d151b320",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p8-7ec2aaa0a9",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p8-eea48f42b8",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p8-e44c176157",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p8-3cff9f68eb",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p8-7f413335b4",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p8-cdc2f2be28",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p8-3a3c20ec34",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p8-6d91d33518",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p8-66d46e5f93",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p8-0a7097ae72",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p8-0359b56213",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p8-f55332f6ae",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p8-d34142bdfb",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p8-b0a53d52cc",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p8-0da82098c9",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p8-1e05ccb932",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p9-4cc410755a",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p9-cf50d952e3",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p9-e38c1d2aa4",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p9-4be60e0b8d",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p9-f5168d3f1d",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p9-57985c215e",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p9-890959b244",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p9-46b7dad00f",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p9-c0e603184d",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p9-0713236765",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p9-44c6e4a641",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p9-19f8830218",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p9-548223e036",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p9-3bb6040666",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p9-16afd1c2f7",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p9-5a074461b9",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p9-e2636e2581",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p9-af2bf3e06c",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p16-c650340ab7",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p16-228828e218",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-2f822c9c23",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-c403cc74af",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-652d68022f",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-327f6675be",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-0b691159c3",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-75b5108206",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-a61b0ed9a3",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-7b6c99a68c",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-33bdca0b0f",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-0a7918f349",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-5fdbd57183",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-9f5e8f4e98",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-7d728be624",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-2b1fe3ffca",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-5e18b67d11",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-83ca8ed256",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-ec7331b2d2",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-0913664909",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-05de7d59d2",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-7dcd4239fb",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-ac1e4abccb",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-b0efa4d527",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-546a6f0c6e",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-d483f9aeed",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-b12273bb5f",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-4d08ec9b6c",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-4207b5cbd3",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-e5dc8dc3d5",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-f29ef2f456",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-7c5eb0536d",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-478ca20598",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-b1fa61f4d8",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-1130c97e34",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-a7c26d9262",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-6d5ed904d9",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-542fde4122",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-dc8a6509ef",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-974451b57e",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-4aea6e71d5",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-d52745a417",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-98c60256a2",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-5fc943e9b6",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-556c4a00d0",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-6308543589",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-6df46343aa",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-5e6c86514c",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-e9604c8252",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-e95cddd8e7",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-359e0a79ba",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-e5c554cc59",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-97131eff5f",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-72f6a9624b",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-4fd004ed55",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-737ecce5a4",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-c901ac71bd",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-7f8b2686ae",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-2a4054334c",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-1246a86916",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-124b01b140",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-4922d75005",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-758bdf0f97",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-2f1a047145",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-b2b2098541",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-31e31f4e36",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-1efbd1a1f0",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-a5697cf3b9",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-0d9d40003f",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-f8c08f650f",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-320a931762",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-91e55c472e",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-3492bda7b7",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-e3368b622f",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-6c6eb00517",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-03a14c6b2c",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-c99a6d5033",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-29af6fb08c",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-d07e3c0615",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-7cc399262b",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-a00925a349",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-21ea19a8bc",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-b1d39697e6",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-c442b0fd71",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-ffb3d556c0",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-d212c07140",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-5411d6d66f",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-6f0001cab3",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-83ad0ec06d",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-cc9531fc5d",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-af48c6d31d",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-6b5bcc30b9",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-6b502b9491",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-a97d178ed7",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-991414619e",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-6e4f5fa76a",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-274d09f074",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-4d0da3986e",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-68bf38e01e",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-1379f04c15",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-446218812b",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-0572b034ac",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-bff905df49",
+  "results/https://data.aegean.ai/vla/kz2206/results/2501.15830-p19-c64b36b1bf",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/9f26c735d9",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/78286a902d",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/2700eb4319",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/93094456e2",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/3b70de5263",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/1d077f1e2f",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/3140be525d",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/9c86576313",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/2379751bd3",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/f2d7b7ef62",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/1a73517ae1",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/f38a1f5f2a",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/7303e21777",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/e3d8a94381"
+ ],
+ "contested": [
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/9f26c735d9",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-ab514e1d58#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-c8273dfe06#evidence/0"
+   ],
+   "reason": "TraceVLA on Visual Matching: 2412.10345 reports 57 and 2501.15830 reports 28 for the same model, same benchmark and metric. Both rows are labeled Visual Matching, so this is a real disagreement, though the two entries are a re-evaluation of the same model."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/78286a902d",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-4f1e5dc758#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-ad041cf887#evidence/0"
+   ],
+   "reason": "TraceVLA on Visual Matching: 2412.10345 reports 57 and 2501.15830 reports 53.7 for the same model and metric with the same label. Genuine numeric disagreement."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/2700eb4319",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-4f1e5dc758#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-315cd5ae6a#evidence/0"
+   ],
+   "reason": "TraceVLA on Visual Matching: 2412.10345 reports 28 and 2501.15830 reports 53.7 under the same label and metric. Genuine disagreement."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/93094456e2",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-934dad0400#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-315cd5ae6a#evidence/0"
+   ],
+   "reason": "TraceVLA on Visual Matching: 2412.10345 reports 28 and 2501.15830 reports 57 under the same label and metric. Genuine disagreement."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/3b70de5263",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2411.19650-p6-f68b5a75b3#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-e0b231c376#evidence/0"
+   ],
+   "reason": "RT-X on Visual Matching: 2412.10345 reports 55 and 2501.15830 reports 56.7 under the same label and metric. Genuine numeric disagreement."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/1d077f1e2f",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-13a0e1593f#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-e0b231c376#evidence/0"
+   ],
+   "reason": "RT-X on Visual Matching: 2412.10345 reports 52.8 and 2501.15830 reports 56.7 under the same label and metric. Genuine disagreement."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/3140be525d",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-5fe4e0e392#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-e0b231c376#evidence/0"
+   ],
+   "reason": "RT-X on Visual Matching: 2412.10345 reports 22.5 and 2501.15830 reports 56.7 under the same label and metric. Genuine disagreement."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/9c86576313",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-b364feab32#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-e0b231c376#evidence/0"
+   ],
+   "reason": "RT-X on Visual Matching: 2412.10345 reports 45.8 and 2501.15830 reports 56.7 under the same label and metric. Genuine disagreement."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/2379751bd3",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-13a0e1593f#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-5a8d754c4f#evidence/0"
+   ],
+   "reason": "RT-X on Visual Matching: 2412.10345 reports 55 and 2501.15830 reports 31.7 under the same label and metric. Genuine disagreement."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/f2d7b7ef62",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-5fe4e0e392#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-5a8d754c4f#evidence/0"
+   ],
+   "reason": "RT-X on Visual Matching: 2412.10345 reports 52.8 and 2501.15830 reports 31.7 under the same label and metric. Genuine disagreement."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/1a73517ae1",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-b364feab32#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-5a8d754c4f#evidence/0"
+   ],
+   "reason": "RT-X on Visual Matching: 2412.10345 reports 22.5 and 2501.15830 reports 31.7 under the same label and metric. Genuine disagreement."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/f38a1f5f2a",
+   "claim": "https://data.aegean.ai/vla/kz2206/results/2412.10345-p6-da081ed5b8#evidence/0",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/results/2501.15830-p6-5a8d754c4f#evidence/0"
+   ],
+   "reason": "RT-X on Visual Matching: 2412.10345 reports 45.8 and 2501.15830 reports 31.7 under the same label and metric. Genuine disagreement."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/7303e21777",
+   "claim": "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/18",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/59"
+   ],
+   "reason": "Earlier says OpenVLA performs slightly better than the (unnamed) approach; newer says the paper's method significantly outperforms OpenVLA (72.7% vs 54.5%). This is a direct reversal of the relative performance of the same model."
+  },
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/e3d8a94381",
+   "claim": "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/3",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/models/openvla#evidence/59"
+   ],
+   "reason": "Earlier claims a 59.1% margin over OpenVLA in success rate; newer reports a 18.2-point gap (72.7% vs 54.5%) in a different evaluation. Not the same measurement, so this is weak; kept only as context, not a dispute."
+  }
+ ],
+ "dropped": [
+  "models: the quote is not word for word on page 1 (or anywhere in the paper): 'we propose SpatialVLA, a spatial-enhanced vision-language-action model'",
+  "models: the quote is not word for word on page 10 (or anywhere in the paper): 'we present SpatialVLA, an innovative vision-language-action model to explore efficient spatial representations for generalist robot policy.'"
+ ],
+ "check_errors": []
+}

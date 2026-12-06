@@ -1,0 +1,45 @@
+{
+ "paper": "2307.15818",
+ "lake_snapshot_after": 64,
+ "stats": {
+  "input_tokens": 125891,
+  "output_tokens": 8785,
+  "requests": 9,
+  "contested_detail": [],
+  "models": 11,
+  "datasets": 5,
+  "trained_on": 5,
+  "results": 0,
+  "contested": 0,
+  "dropped": 1
+ },
+ "rows_written": [
+  "papers/https://data.aegean.ai/vla/kz2206/papers/2307.15818",
+  "models/https://data.aegean.ai/vla/kz2206/models/rt-2",
+  "models/https://data.aegean.ai/vla/kz2206/models/rt-1",
+  "models/https://data.aegean.ai/vla/kz2206/models/pali-x",
+  "models/https://data.aegean.ai/vla/kz2206/models/palm-e",
+  "models/https://data.aegean.ai/vla/kz2206/models/vc-1",
+  "models/https://data.aegean.ai/vla/kz2206/models/moo",
+  "models/https://data.aegean.ai/vla/kz2206/models/rt-2-pali-3b",
+  "models/https://data.aegean.ai/vla/kz2206/models/r3m",
+  "models/https://data.aegean.ai/vla/kz2206/models/rt-2-pali-x-55b",
+  "models/https://data.aegean.ai/vla/kz2206/models/rt-2-palm-e-12b",
+  "models/https://data.aegean.ai/vla/kz2206/models/pali-3b",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/rt-1-robot-demonstration-dataset",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/open-x-embodiment-dataset",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/ego4d",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/webli",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/language-table-datasets",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/rt-2--rt-1-robot-demonstration-dataset--co-training",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/rt-2--rt-1-teleoperation-demonstration-data-everyday-robots--co-training",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/rt-2--rt-1-teleoperation-demonstration-data-everyday-robots--web-data-co-fine-tuning",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/rt-2--webli--web-data-co-fine-tuning",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/r3m--ego4d--pretraining"
+ ],
+ "contested": [],
+ "dropped": [
+  "models: the quote is not word for word on page 9 (or anywhere in the paper): 'BC-Zero (Jang et al., 2021) 72 \u00b1 3'"
+ ],
+ "check_errors": []
+}

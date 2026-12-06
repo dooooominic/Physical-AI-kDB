@@ -1,0 +1,94 @@
+{
+ "paper": "2406.09246",
+ "lake_snapshot_after": 91,
+ "stats": {
+  "input_tokens": 263744,
+  "output_tokens": 20082,
+  "requests": 20,
+  "contested_detail": [
+   {
+    "iri": "https://data.aegean.ai/vla/kz2206/contested/aa15436c0a",
+    "claim": "https://data.aegean.ai/vla/kz2206/models/rt-x#evidence/3",
+    "disputed_by": [
+     "https://data.aegean.ai/vla/kz2206/models/rt-x#evidence/12"
+    ],
+    "reason": "Earlier paper reports RT-1-X does not outperform the RT-1 baseline (underfitting), while newer paper says RT-1-X struggles on tested tasks, often failing to manipulate the correct object. Both are negative about RT-1-X, so they agree rather than contradict; not a dispute on the same property. (Not a true dispute.)"
+   }
+  ],
+  "models": 11,
+  "datasets": 4,
+  "trained_on": 8,
+  "results": 30,
+  "contested": 1,
+  "dropped": 0
+ },
+ "rows_written": [
+  "papers/https://data.aegean.ai/vla/kz2206/papers/2406.09246",
+  "models/https://data.aegean.ai/vla/kz2206/models/openvla",
+  "models/https://data.aegean.ai/vla/kz2206/models/rt-x",
+  "models/https://data.aegean.ai/vla/kz2206/models/octo",
+  "models/https://data.aegean.ai/vla/kz2206/models/diffusion-policy",
+  "models/https://data.aegean.ai/vla/kz2206/models/rt-2",
+  "models/https://data.aegean.ai/vla/kz2206/models/prismatic-7b",
+  "models/https://data.aegean.ai/vla/kz2206/models/prismatic-vlm",
+  "models/https://data.aegean.ai/vla/kz2206/models/llava",
+  "models/https://data.aegean.ai/vla/kz2206/models/idefics-1",
+  "models/https://data.aegean.ai/vla/kz2206/models/openvla-bridge-siglip",
+  "models/https://data.aegean.ai/vla/kz2206/models/openvla-bridge",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/open-x-embodiment-dataset",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/droid",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/bridgedata-v2",
+  "datasets/https://data.aegean.ai/vla/kz2206/datasets/libero",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/openvla--open-x-embodiment-dataset--pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/openvla--bridgedata-v2--pretraining",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/openvla--droid--co-training",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/openvla--open-x-embodiment-dataset--fine-tuning",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/openvla-bridge--bridgedata-v2--fine-tuning",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/openvla--bridgedata-v2--fine-tuning",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/openvla--libero--fine-tuning",
+  "trained_on/https://data.aegean.ai/vla/kz2206/trained-on/octo--libero--fine-tuning",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-748135a834",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-240b257115",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-b567d4139a",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-883e63c96b",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-9f513e7103",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-cd3e2477c7",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-0f7957a926",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-7efbd66ca8",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-24c5d68a07",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-0af795604b",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-a72be4e8bc",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-5ec7df6099",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-60daff6264",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-75bf1244c1",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-81c4dcd714",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-ff2a35b99c",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-4c5544e1cb",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-73fa64c374",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-c146f8005d",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-c69fc094d9",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-35441af430",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-b65c338ef0",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-8be56b6cb3",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-dd77e0fdad",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-4085485d80",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-55e48c6020",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-0fc2efcbf0",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-5b7172cc98",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-5e6e8275e8",
+  "results/https://data.aegean.ai/vla/kz2206/results/2406.09246-p37-731ccdbef8",
+  "contested/https://data.aegean.ai/vla/kz2206/contested/aa15436c0a"
+ ],
+ "contested": [
+  {
+   "iri": "https://data.aegean.ai/vla/kz2206/contested/aa15436c0a",
+   "claim": "https://data.aegean.ai/vla/kz2206/models/rt-x#evidence/3",
+   "disputed_by": [
+    "https://data.aegean.ai/vla/kz2206/models/rt-x#evidence/12"
+   ],
+   "reason": "Earlier paper reports RT-1-X does not outperform the RT-1 baseline (underfitting), while newer paper says RT-1-X struggles on tested tasks, often failing to manipulate the correct object. Both are negative about RT-1-X, so they agree rather than contradict; not a dispute on the same property. (Not a true dispute.)"
+  }
+ ],
+ "dropped": [],
+ "check_errors": []
+}
