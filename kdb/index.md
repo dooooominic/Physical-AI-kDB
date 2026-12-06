@@ -1,0 +1,7 @@
+# The kDB of kz2206
+* [Core ontology](ontology/core/index.md) - seed terms
+* [VLA ontology](ontology/vla/index.md) - seed terms
+* [Datasets ontology](ontology/datasets/index.md) - seed terms
+* [Robotics ontology](ontology/robotics/index.md) - seed terms
+* [VLA datasets ontology](ontology/vla-datasets/index.md) - seed terms
+* [VLA benchmark suites ontology](ontology/vla-benchmarks/index.md) - seed terms
