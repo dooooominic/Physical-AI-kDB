@@ -6,7 +6,7 @@ A Pydantic AI agent that compiles 30 vision-language-action (VLA) papers into a 
 value, page and bbox it rests on, highlighted in `kdb/annotated/<arxiv-id>.pdf`; `okf-validate` and
 `okf-ground` pass on the whole kDB.
 
-Google Drive Link: https://drive.google.com/drive/u/1/folders/12opqz0ORpPYOafMkOrQvftwgS-Vu1uSD 
+Google Drive Link including Recorded Demo Video: https://drive.google.com/drive/u/1/folders/12opqz0ORpPYOafMkOrQvftwgS-Vu1uSD 
 
 ## Setup
 
