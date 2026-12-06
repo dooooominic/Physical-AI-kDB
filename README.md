@@ -1,4 +1,4 @@
-# Physical AI kDB — team `kz2206`
+# Physical AI kDB Final Project — netID `kz2206`
 
 A Pydantic AI agent that compiles 30 vision-language-action (VLA) papers into a grounded Knowledge DB
 (kDB types in `kdb/`, instances in the DuckLake lake in `lake/`), built on the course
@@ -83,19 +83,3 @@ compared.
   `okf-diff --snapshots`, `okf-diff --git` and the ingest report).
 
 Verify an export: `uv run okf-restore <export> restored && uv run okf-validate kdb --lake-config restored/kdb.toml && uv run okf-ground kdb --lake-config restored/kdb.toml`.
-
-## Demo cheat sheet
-
-```bash
-export OPENROUTER_API_KEY=...
-uv run kdb ask "What datasets was Octo pretrained on?"
-uv run kdb ask --show "Compare OpenVLA-OFT and pi0 on LIBERO-Long."            # multi-paper, opens highlights
-uv run kdb ask "How robust is OpenVLA-OFT to camera viewpoint changes?"         # after Submission 2
-uv run kdb ask "What GPU does RT-3 need?"                                       # unanswerable -> refusal
-uv run kdb ask --save "Which models report CALVIN ABC->D average length?"      # analyses row, validated
-uv run okf-validate kdb && uv run okf-ground kdb
-uv run kdb history
-uv run kdb history --paper 2502.19645
-```
-
-Tests run offline: `uv run pytest`.
