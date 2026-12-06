@@ -91,7 +91,7 @@ def _ask(toml: Path, root: Path, args) -> int:
         from pydantic_ai.exceptions import UsageLimitExceeded
         try:
             run = agent.run_sync(args.question, deps=deps,
-                                 usage_limits=UsageLimits(request_limit=10, input_tokens_limit=100_000))
+                                 usage_limits=UsageLimits(request_limit=12, input_tokens_limit=160_000))
         except UsageLimitExceeded:
             from pydantic_ai.usage import RunUsage
             out = ask.Answer(answerable=False, note="no grounded answer was found within the per-question budget")

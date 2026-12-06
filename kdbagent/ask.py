@@ -36,6 +36,7 @@ How to work:
    "CALVIN", "SIMPLER Visual Matching"; narrower suites are included), training_links for which data a
    model was trained on, contested for disputes, read_row to see a row's evidence entries (quotes/values
    with paper and page), sql for anything else (read-only SELECT).
+   Use filters (model + suite + perturbation + paper) to keep result lists short.
 3. Answer with claims. Each claim is one sentence in your words, names ONE row by its iri, and lists the
    indexes of that row's evidence entries that support it (read_row shows them, counted from 0). For a
    result row, evidence 0 is the table value. Mention the paper (arXiv id) and setting when numbers
@@ -112,11 +113,17 @@ class Deps:
         return t.pref_label if t else self.names.get(iri, iri)
 
 
+import threading
+
+_DB = threading.Lock()  # one DuckDB connection: tools that run in parallel take turns
+
+
 def _retry(fn):
     @functools.wraps(fn)
     def wrapped(*args, **kwargs):
         try:
-            return fn(*args, **kwargs)
+            with _DB:
+                return fn(*args, **kwargs)
         except (ToolInputError, ValueError) as e:
             raise ModelRetry(str(e)) from e
         except Exception as e:  # SQL errors and the like: let the model fix its call
@@ -170,10 +177,11 @@ def make_agent(model, settings: dict | None = None, retries: int = 3) -> Agent[D
     @_retry
     def find_results(ctx: RunContext[Deps], model: str | None = None, benchmark_or_suite: str | None = None,
                      task: str | None = None, embodiment: str | None = None, perturbation: str | None = None,
-                     metric_contains: str | None = None, paper_arxiv_id: str | None = None, limit: int = 30) -> list[dict]:
+                     metric_contains: str | None = None, paper_arxiv_id: str | None = None, limit: int = 15) -> list[dict]:
         """Result rows (numbers a paper reports). Filters: model (name or iri), benchmark_or_suite (label such as
         "LIBERO", "LIBERO-Long", "CALVIN ABC->D", "SIMPLER Visual Matching"; narrower suites included), task,
-        embodiment, perturbation ("none" for clean results), metric text, paper arXiv id."""
+        embodiment, perturbation ("none" for clean results), metric text, paper arXiv id. Each row shows its
+        evidence_0 (the table value); cite it as evidence [0] without calling read_row."""
         d = ctx.deps
         where, args = [], []
         if model:
@@ -215,12 +223,16 @@ def make_agent(model, settings: dict | None = None, retries: int = 3) -> Agent[D
         if paper_arxiv_id:
             where.append("iri LIKE ?")
             args.append(f"%/results/{paper_arxiv_id}-%")
-        sql = "SELECT iri, title, value, metric, trials, suite, perturbation FROM results"
+        sql = "SELECT iri, title, value, metric, trials, suite, perturbation, evidence FROM results"
         if where:
             sql += " WHERE " + " AND ".join(where)
         rows = d.con.execute(sql + f" ORDER BY title LIMIT {min(int(limit), 80)}", args).fetchall()
-        return [{"iri": i, "title": t, "value": v, "metric": m, "trials": tr, "suite": d.label(s),
-                 "perturbation": d.label(p)} for i, t, v, m, tr, s, p in rows]
+        out = []
+        for i, t, v, m, tr, s, p, ev in rows:
+            e0 = (_json_list(ev) or [{}])[0]
+            out.append({"iri": i, "title": t, "value": v, "trials": tr, "perturbation": d.label(p),
+                        "evidence_0": f"{d.paper_of.get(e0.get('sha256'))} p.{e0.get('page')} value {e0.get('value')}"})
+        return out
 
     @agent.tool
     @_retry
