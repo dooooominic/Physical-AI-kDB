@@ -14,3 +14,4 @@
 * **SeedOntology** (root): seeded the datasets ontology, 8 pages written
 * **SeedOntology** (root): seeded the robotics ontology, 31 pages written
 * **SeedOntology** (root): seeded the vla-datasets ontology, 8 pages written
+* **SeedOntology** (root): seeded the vla-benchmarks ontology, 6 pages written
